@@ -98,7 +98,7 @@
                             <i class="fas fa-ambulance"></i>
                             <h4>Hostpital Address</h4>
                             <p>
-                               5 Consul Arcade , Chlipi Tank, Chetan Medicial Complex, Uttar Pradesh (UP) (250002)
+                               B7, opposite Tulsi Nursing Home, Samrat Palace, Ramgarhi, Meerut, Uttar Pradesh 250003, India
                             </p>
                             <ul>
                                 <li>
@@ -254,6 +254,14 @@
                                 <div class="col-lg-12">
                                     <div class="form-group comments">
                                         <textarea class="form-control" id="comments" name="comments" placeholder="Tell Us About Project *"></textarea>
+                                    </div>
+                                </div>
+                                <div class="col-lg-12">
+                                    <div class="form-group" style="display: flex; align-items: flex-start; gap: 8px; margin-bottom: 15px;">
+                                        <input type="checkbox" id="dpdp-consent-contact" name="dpdp_consent" required style="width: auto; height: auto; margin-top: 4px; flex-shrink: 0;">
+                                        <label for="dpdp-consent-contact" style="font-size: 13px; line-height: 1.4; color: #333; font-weight: 400; margin: 0; text-align: left;">
+                                            I consent to the collection and processing of my personal data for appointment &amp; enquiry purposes in accordance with the <a href="privacy-policy.php" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
+                                        </label>
                                     </div>
                                 </div>
                                 <div class="col-lg-12">

@@ -6,15 +6,15 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Dr. Arun Goel is a preeminent ENT Specialist in Meerut, renowned for cochlear implant surgery. With decades of expertise, he offers unparalleled ENT care. Book an appointment today!">
-    <meta name="Title" content="Dr. Arun Goel - Leading ENT Specialist & Cochlear Implant Surgeon in Meerut">
+    <meta name="description" content="Seeking an experienced ENT specialist in Meerut? Consult Dr. Arun Goel for expert care for ear, nose, throat disorders, hearing loss, sinus and voice-related conditions.">
+    <meta name="Title" content="ENT Specialist in Meerut | ENT Doctor- Dr. Arun Goel">
 
 
    
 
 
     <!-- ========== Page Title ========== -->
-    <title>Dr. Arun Goel - Leading ENT Specialist & Cochlear Implant Surgeon in Meerut</title>
+    <title>ENT Specialist in Meerut | ENT Doctor- Dr. Arun Goel</title>
 
      <?php include('header-link.php'); ?>
  
@@ -634,52 +634,6 @@
         <!-- End Shape -->
     </div>
 
-
-
-   <!-- meterrrrrr -->
-
-
-   <div class="fun-factor-area half-bg-light-bottom  default-padding-bottom">
-    <div class="container-fluid" style="padding:0px !important">
-        <div class="fun-fact-items bg-gradient text-light text-center">
-            <div class="row">
-                <div class="col-lg-4 col-md-6 item">
-                    <div class="fun-fact">
-                        <div class="timer" data-to="300000" data-speed="5000">300000</div>
-                        <span class="medium">Patients Treated</span>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 item">
-                    <div class="fun-fact">
-                        <div class="timer" data-to="25000" data-speed="5000">25000</div>
-                        <span class="medium">Successful Surgeries</span>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 item">
-                    <div class="fun-fact">
-                        <div class="timer" data-to="25" data-speed="5000">25</div>
-                        <span class="medium">Years of Experience</span>
-                    </div>
-                </div>
-
-              
-              
-            </div>
-        </div>
-    </div>
-</div>
-
-
-
-<!-- end-meter -->
-
-
-
-
-
-
-
-
     <!-- End Choose Us -->
 
     <!-- Start Team 
@@ -760,6 +714,234 @@
 
 
 
+
+    <!-- Start Home FAQ Section
+    ============================================= -->
+    <section class="home-faq-section" style="padding: 70px 0; background-color: #f8f9fc;">
+        <style>
+            .home-faq-eyebrow {
+                color: #ea661c;
+                font-size: 13px;
+                font-weight: 700;
+                letter-spacing: 1.4px;
+                text-transform: uppercase;
+                margin-bottom: 8px;
+            }
+            .home-faq-heading {
+                color: #0b2239;
+                font-size: 36px;
+                font-weight: 800;
+                margin-bottom: 12px;
+            }
+            .home-faq-sub {
+                color: #475569;
+                font-size: 16px;
+                max-width: 640px;
+                margin: 0 auto 40px;
+                line-height: 1.6;
+            }
+            .home-faq-list {
+                max-width: 900px;
+                margin: 0 auto;
+            }
+            .home-faq-card {
+                background: #ffffff;
+                border-radius: 12px;
+                margin-bottom: 14px;
+                box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+                border: 1px solid #eef2f6;
+                overflow: hidden;
+            }
+            .home-faq-btn {
+                width: 100%;
+                background: #ffffff;
+                border: none;
+                padding: 20px 24px;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 16px;
+                text-align: left;
+                cursor: pointer;
+                font-size: 16px;
+                font-weight: 700;
+                color: #0b2239;
+                transition: background-color 0.2s ease;
+            }
+            .home-faq-btn:hover {
+                background: #fcfdff;
+            }
+            .home-faq-icon {
+                width: 34px;
+                height: 34px;
+                border-radius: 50%;
+                background: #f1f5f9;
+                color: #004264;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                flex-shrink: 0;
+                transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease;
+            }
+            .home-faq-card.active .home-faq-icon {
+                transform: rotate(180deg);
+                background: #004264;
+                color: #ffffff;
+            }
+            .home-faq-answer {
+                display: none;
+                padding: 0 24px 20px;
+                color: #475569;
+                font-size: 15px;
+                line-height: 1.7;
+                border-top: 1px solid #f1f5f9;
+                padding-top: 14px;
+            }
+            .home-faq-card.active .home-faq-answer {
+                display: block;
+            }
+            @media (max-width: 767px) {
+                .home-faq-heading {
+                    font-size: 28px;
+                }
+                .home-faq-btn {
+                    padding: 16px 18px;
+                    font-size: 15px;
+                }
+            }
+        </style>
+        <div class="container">
+            <div class="text-center">
+                <div class="home-faq-eyebrow">GOT QUESTIONS?</div>
+                <h2 class="home-faq-heading">Frequently Asked Questions</h2>
+                <p class="home-faq-sub">
+                    Find expert answers to common questions about ENT treatments, appointment booking, and specialized patient care.
+                </p>
+            </div>
+
+            <div class="home-faq-list" id="homeFaqList">
+                <div class="home-faq-card">
+                    <button type="button" class="home-faq-btn" aria-expanded="false">
+                        <span>What conditions does an ENT specialist treat?</span>
+                        <span class="home-faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="home-faq-answer">
+                        An ENT specialist (otolaryngologist) diagnoses and treats conditions affecting the ear, nose, throat, head, and neck—including ear infections, hearing loss, tinnitus, vertigo, sinusitis, nasal polyps, deviated septum, tonsillitis, voice disorders, snoring/sleep apnea, and thyroid conditions.
+                    </div>
+                </div>
+
+                <div class="home-faq-card">
+                    <button type="button" class="home-faq-btn" aria-expanded="false">
+                        <span>Does Dr. Arun Goel provide treatment for hearing loss?</span>
+                        <span class="home-faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="home-faq-answer">
+                        Yes. Dr. Arun Goel offers complete evaluation and treatment for both temporary and permanent hearing loss—ranging from earwax removal and medical/microscopic ear care to hearing aids and cochlear implant surgery in Meerut.
+                    </div>
+                </div>
+
+                <div class="home-faq-card">
+                    <button type="button" class="home-faq-btn" aria-expanded="false">
+                        <span>Can snoring be related to an ENT problem?</span>
+                        <span class="home-faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="home-faq-answer">
+                        Yes. Snoring is frequently caused by narrowing or blockage in the upper airway due to a deviated nasal septum, chronic sinus congestion, enlarged tonsils or adenoids, or relaxed throat tissues, and may also indicate obstructive sleep apnea.
+                    </div>
+                </div>
+
+                <div class="home-faq-card">
+                    <button type="button" class="home-faq-btn" aria-expanded="false">
+                        <span>What causes repeated ear infections in adults?</span>
+                        <span class="home-faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="home-faq-answer">
+                        Repeated ear infections in adults are commonly triggered by Eustachian tube dysfunction, chronic sinusitis or nasal allergies, moisture trapped in the ear canal after swimming, smoking exposure, or an underlying eardrum perforation.
+                    </div>
+                </div>
+
+                <div class="home-faq-card">
+                    <button type="button" class="home-faq-btn" aria-expanded="false">
+                        <span>Can excessive earwax cause hearing problems?</span>
+                        <span class="home-faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="home-faq-answer">
+                        Yes. When earwax builds up and becomes impacted against the eardrum, it can block sound waves and cause muffled hearing, ear fullness, ringing (tinnitus), or mild earache. Safe microscopic or suction removal by an ENT specialist quickly restores clarity.
+                    </div>
+                </div>
+
+                <div class="home-faq-card">
+                    <button type="button" class="home-faq-btn" aria-expanded="false">
+                        <span>What are nasal polyps, and can they affect breathing?</span>
+                        <span class="home-faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="home-faq-answer">
+                        Nasal polyps are soft, non-cancerous growths that develop along the lining of the nasal passages or sinuses due to chronic inflammation or allergies. Larger polyps can block airflow, causing persistent nasal congestion, mouth breathing, snoring, and reduced smell.
+                    </div>
+                </div>
+
+                <div class="home-faq-card">
+                    <button type="button" class="home-faq-btn" aria-expanded="false">
+                        <span>Why do I lose my sense of smell?</span>
+                        <span class="home-faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="home-faq-answer">
+                        Loss or reduction of smell (anosmia or hyposmia) is most often caused by nasal congestion from colds, allergies, chronic sinusitis, nasal polyps, or viral upper respiratory infections. An endoscopic nasal exam helps identify and treat the root cause.
+                    </div>
+                </div>
+
+                <div class="home-faq-card">
+                    <button type="button" class="home-faq-btn" aria-expanded="false">
+                        <span>What causes difficulty swallowing food or liquids?</span>
+                        <span class="home-faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="home-faq-answer">
+                        Difficulty swallowing (dysphagia) can result from throat infections, enlarged tonsils, acid reflux (GERD/LPR), esophageal irritation, or thyroid enlargement. Persistent swallowing trouble should be evaluated promptly by an ENT specialist.
+                    </div>
+                </div>
+
+                <div class="home-faq-card">
+                    <button type="button" class="home-faq-btn" aria-expanded="false">
+                        <span>What causes recurrent throat infections?</span>
+                        <span class="home-faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="home-faq-answer">
+                        Recurrent throat infections are often linked to chronic tonsillitis, post-nasal drip from sinusitis or allergies, acid reflux irritating the throat, or repeated exposure to viral and bacterial infections.
+                    </div>
+                </div>
+
+                <div class="home-faq-card">
+                    <button type="button" class="home-faq-btn" aria-expanded="false">
+                        <span>How can I book an appointment with Dr. Arun Goel?</span>
+                        <span class="home-faq-icon"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="home-faq-answer">
+                        You can book an appointment online through our Contact Us page, submit a callback request on any treatment page, or call our clinic directly at +91 9548508510, +91 7500035597, or +91 0121-2663945 (Monday to Saturday, 10:00 AM to 6:00 PM).
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script>
+            (function () {
+                var cards = document.querySelectorAll('#homeFaqList .home-faq-card');
+                cards.forEach(function (card) {
+                    var btn = card.querySelector('.home-faq-btn');
+                    btn.addEventListener('click', function () {
+                        var isOpen = card.classList.contains('active');
+                        cards.forEach(function (c) {
+                            c.classList.remove('active');
+                            c.querySelector('.home-faq-btn').setAttribute('aria-expanded', 'false');
+                        });
+                        if (!isOpen) {
+                            card.classList.add('active');
+                            btn.setAttribute('aria-expanded', 'true');
+                        }
+                    });
+                });
+            })();
+        </script>
+    </section>
+    <!-- End Home FAQ Section -->
 
     <!-- Start Testomonials 
     ============================================= -->

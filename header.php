@@ -90,7 +90,7 @@
         >
           <i class="fa fa-bars"></i>
         </button>
-        <a class="navbar-brand" href="index">
+        <a class="navbar-brand" href="index.php">
           <img
             src="assets/img/logo web.png"
             class="logo logo-regular"
@@ -109,49 +109,50 @@
           data-out="fadeOutUp"
         >
           <li class="dropdown">
-            <a href="index">Home</a>
+            <a href="index.php">Home</a>
           </li>
           <li>
-            <a href="about">About</a>
+            <a href="about.php">About</a>
           </li>
           <li class="dropdown">
             <a href="#" class="dropdown-toggle" data-toggle="dropdown"
               >Services</a
             >
             <ul class="dropdown-menu">
-              <li><a href="ear">Ear</a></li>
-              <li><a href="tinnitus">Tinnitus </a></li>
-              <li><a href="nose">Nose Conditions </a></li>
-              <li><a href="sinusitis">Sinusitis </a></li>
-              <li><a href="deviated-septum">Deviated Septum </a></li>
-              <li><a href="throat">Throat Conditions </a></li>
-              <li><a href="tonsillitis">Tonsillitis </a></li>
-              <li><a href="voice">Voice Disorders </a></li>
-              <li><a href="pediatric-ent">Pediatric ENT Care </a></li>
-              <li><a href="ear-infections"> Ear Infections in Children </a></li>
-              <li><a href="pediatric-sinusitis">Pediatric Sinusitis </a></li>
-              <li><a href="sleep-apnea">Sleep Apnea & Snoring </a></li>
+              <li><a href="ear.php">Ear</a></li>
+              <li><a href="tinnitus.php">Tinnitus </a></li>
+              <li><a href="nose.php">Nose Conditions </a></li>
+              <li><a href="sinusitis.php">Sinusitis </a></li>
+              <li><a href="deviated-septum.php">Deviated Septum </a></li>
+              <li><a href="throat.php">Throat Conditions </a></li>
+              <li><a href="tonsillitis.php">Tonsillitis </a></li>
+              <li><a href="voice.php">Voice Disorders </a></li>
+              <li><a href="pediatric-ent.php">Pediatric ENT Care </a></li>
+              <li><a href="ear-infections.php"> Ear Infections in Children </a></li>
+              <li><a href="pediatric-sinusitis.php">Pediatric Sinusitis </a></li>
+              <li><a href="sleep-apnea.php">Sleep Apnea &amp; Snoring </a></li>
               <!-- <li><a href="#">Hearing and Balance                                </a></li> -->
-              <li><a href="vertigo">Vertigo </a></li>
-              <li><a href="thyroid-cancer"> Thyroid Cancer </a></li>
+              <li><a href="vertigo.php">Vertigo </a></li>
+              <li><a href="thyroid-cancer.php"> Thyroid Cancer </a></li>
             </ul>
           </li>
              
-            <li class="dropdown">
+          <li class="dropdown">
             <a href="#" class="dropdown-toggle" data-toggle="dropdown"
               >Facilities</a
             >
             <ul class="dropdown-menu">
-              <li><a href="opd">OPD</a></li>
-              <li><a href="hearing">Hearing,vertigo & speech clinic</a></li>
-              <li><a href="moduler">Moduler OT</a></li>
-              </ul>
+              <li><a href="opd.php">OPD</a></li>
+              <li><a href="hearing.php">Hearing, vertigo &amp; speech clinic</a></li>
+              <li><a href="moduler.php">Moduler OT</a></li>
+            </ul>
+          </li>
           <li class="dropdown">
-            <a href="https://drarungoel.com/blog">Blogs</a>
+            <a href="blog.php">Blog</a>
           </li>
 
           <li>
-            <a href="contact-us">Contact</a>
+            <a href="contact-us.php">Contact</a>
           </li>
         </ul>
       </div>

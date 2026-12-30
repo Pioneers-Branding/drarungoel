@@ -8,7 +8,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
         content="Expert Pediatric ENT services by Dr. Arun Goel in Meerut. Specializing in treating common and complex ear, nose, and throat issues in children. Compassionate, comprehensive care for your little ones.">
-    <meta name="Title" content="Dr. Arun Goel - Premier Pediatric ENT Care in Meerut">
+    <meta name="Title" content="Pediatric ENT Care | Dr. Arun Goel">
 
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/linuxguist/faqa@main/styles.css">
 
@@ -16,7 +16,7 @@
 
 
     <!-- ========== Page Title ========== -->
-    <title>Pediatric ENT Care</title>
+    <title>Pediatric ENT Care | Dr. Arun Goel</title>
 
     <?php include('header-link.php'); ?>
 
@@ -124,7 +124,7 @@
             <div class="row">
               <div class="col-lg-7">
                 <h1 style="font-size: 40px;">
-                  <a href="#" style="color:#ff3f1e !important">Comprehensive Pediatric ENT Care in Meerut by Dr. Arun Goel</a>
+                  <a href="#" style="color:#ff3f1e !important">Pediatric ENT Care: Dr. Arun Goel</a>
                 </h1>
                <p style="color:#fff; font-size:17px">At Dr. Arun Goel's ENT Clinic in Meerut, we understand the unique challenges of pediatric ENT conditions. Our clinic specialises in treating a wide range of children's ear, nose, and throat disorders, offering compassionate, child-friendly care. With his extensive experience and gentle approach, Dr. Goel ensures the best possible outcomes for our young patients.</p>
                 <!--<div class="ivf_sec taining-list-block">-->
@@ -139,9 +139,9 @@
                 <!--</div>-->
                 <br> 
                 <div style=" background:#fff; padding:18px; padding-left:55px; border-radius:20px ; box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;">
-                <h1 style="font-size: 40px; color: #fff">
+                <h2 style="font-size: 40px; color: #fff">
                   <a href="#">Book an Appointment </a>
-                </h1>
+                </h2>
 
                 <!--<div class="form col-md-12 align-self-end ">-->
                                        <form accept-charset='UTF-8' action='https://app.formester.com/forms/930a6fb1-5552-4bc5-96f3-cbd3702df31a/submissions' method='POST'>
@@ -170,7 +170,12 @@
                     </div>
                   </div>
                   <br />
-                  <button
+                  <div style="display: flex; align-items: flex-start; gap: 8px; margin-top: 10px; margin-bottom: 12px;">
+                    <input type="checkbox" id="dpdp-consent" name="dpdp_consent" required style="width: auto; height: auto; margin-top: 4px; flex-shrink: 0;" />
+                    <label for="dpdp-consent" style="font-size: 12px; line-height: 1.4; color: #333; font-weight: 400; margin: 0;">
+                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy.php" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
+                    </label>
+                  </div>                  <button
                     class="btn text-light formBtn1"
                     style="background: #ea661c; box-shadow: 1px 3px #888888; padding: 10px 20px 10px 20px">
                     Get a call back

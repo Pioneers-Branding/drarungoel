@@ -65,10 +65,13 @@
                                 <!--    <a href="#">Testimonials</a>-->
                                 <!--</li>-->
                                 <li>
-                                    <a href="https://drarungoel.com/blog">Blog</a>
+                                    <a href="blog.php">Blog</a>
                                 </li>
                                 <li>
                                     <a href="contact-us">Contact</a>
+                                </li>
+                                <li>
+                                    <a href="privacy-policy.php">Privacy Policy</a>
                                 </li>
                             </ul>
                         </div>
@@ -80,7 +83,7 @@
                                 <ul>
                                     <li>
                                         <strong style="font-size: 25px; font-weight:700 !important">Contact</strong> 
-                                        <span>5 Consul Arcade , Chlipi Tank, Chetan Medicial Complex, Uttar Pradesh (U.P) (250002)</span>
+                                        <span>B7, opposite Tulsi Nursing Home, Samrat Palace, Ramgarhi, Meerut, Uttar Pradesh 250003, India</span>
                                     </li>
                                     <li>
                                        
@@ -107,13 +110,13 @@
                     <div class="col-lg-6 text-right social">
                         <ul>
                             <li>
-                                <a href="#"><i class="fab fa-facebook-f"></i> Facebook</a>
+                                <a href="https://www.instagram.com/dr.arungoel_" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i> Instagram</a>
                             </li>
                             <li>
-                                <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+                                <a href="https://www.facebook.com/OfficialDrArun/" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i> Facebook</a>
                             </li>
                             <li>
-                                <a href="#"><i class="fab fa-youtube"></i> Youtube</a>
+                                <a href="https://www.youtube.com/@dr.arungoel" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i> Youtube</a>
                             </li>
                         </ul>
                     </div>
@@ -126,3 +129,36 @@
         
         <!-- End Footer Bottom -->
     </footer>
+
+    <!-- DPDP Cookie & Privacy Notice Banner -->
+    <div id="dpdp-cookie-banner" style="display: none; position: fixed; bottom: 0; left: 0; right: 0; background: #0b2239; color: #ffffff; padding: 14px 20px; z-index: 99999; box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.25); font-size: 14px; line-height: 1.5;">
+        <div class="container" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;">
+            <p style="margin: 0; color: #f1f5f9; flex: 1 1 300px;">
+                We use essential cookies and process personal data only with your consent to provide ENT appointment and consultation services, in compliance with India's <strong>DPDP Act, 2023</strong>. Read our <a href="privacy-policy.php" style="color: #ff8a4c; text-decoration: underline;">Privacy Policy</a>.
+            </p>
+            <div style="display: flex; gap: 10px; flex-shrink: 0;">
+                <button type="button" id="dpdp-cookie-accept" style="background: #ea661c; color: #ffffff; border: none; padding: 8px 18px; border-radius: 4px; cursor: pointer; font-weight: 600; font-size: 13px;">Accept &amp; Continue</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        (function () {
+            var banner = document.getElementById('dpdp-cookie-banner');
+            var acceptBtn = document.getElementById('dpdp-cookie-accept');
+            if (!banner || !acceptBtn) return;
+            try {
+                if (!localStorage.getItem('dpdp_cookie_notice_accepted')) {
+                    banner.style.display = 'block';
+                }
+                acceptBtn.addEventListener('click', function () {
+                    localStorage.setItem('dpdp_cookie_notice_accepted', '1');
+                    banner.style.display = 'none';
+                });
+            } catch (e) {
+                banner.style.display = 'block';
+                acceptBtn.addEventListener('click', function () {
+                    banner.style.display = 'none';
+                });
+            }
+        })();
+    </script>

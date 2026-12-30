@@ -170,7 +170,12 @@
                     </div>
                   </div>
                   <br />
-                  <button
+                  <div style="display: flex; align-items: flex-start; gap: 8px; margin-top: 10px; margin-bottom: 12px;">
+                    <input type="checkbox" id="dpdp-consent" name="dpdp_consent" required style="width: auto; height: auto; margin-top: 4px; flex-shrink: 0;" />
+                    <label for="dpdp-consent" style="font-size: 12px; line-height: 1.4; color: #333; font-weight: 400; margin: 0;">
+                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy.php" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
+                    </label>
+                  </div>                  <button
                     class="btn text-light formBtn1"
                     style="background: #ea661c; box-shadow: 1px 3px #888888; padding: 10px 20px 10px 20px">
                     Get a call back
