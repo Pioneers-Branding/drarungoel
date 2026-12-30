@@ -1,6 +1,9 @@
 RewriteEngine On
 RewriteBase /
 
+# Clean blog post URLs
+RewriteRule ^blog-post/([^/]+)/?$ blog-post.php?slug=$1 [L,QSA]
+
 # Standard PHP extension hiding layout
 RewriteCond %{REQUEST_FILENAME} !-d 
 RewriteCond %{REQUEST_FILENAME}\.php -f 

@@ -2,6 +2,12 @@
 require_once('blog-data.php');
 
 $slug = isset($_GET['slug']) ? trim($_GET['slug']) : '';
+if ($slug === '' && !empty($_SERVER['REQUEST_URI'])) {
+    $req_path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+    if (preg_match('#/blog-post/([^/]+)/?$#', $req_path, $m)) {
+        $slug = urldecode($m[1]);
+    }
+}
 $current_post = null;
 foreach ($blog_posts as $post) {
     if ($post['slug'] === $slug) {
@@ -19,6 +25,7 @@ $page_title = isset($current_post['meta_title']) ? $current_post['meta_title'] :
 <html lang="en">
 
 <head>
+    <base href="/">
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -50,7 +57,7 @@ $page_title = isset($current_post['meta_title']) ? $current_post['meta_title'] :
       },
       "mainEntityOfPage": {
         "@type": "WebPage",
-        "@id": <?php echo json_encode('https://drarungoel.com/blog-post?slug=' . $current_post['slug']); ?>
+        "@id": <?php echo json_encode('https://drarungoel.com/blog-post/' . $current_post['slug']); ?>
       }
     }
     </script>

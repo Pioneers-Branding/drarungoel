@@ -1,12 +1,21 @@
     <meta name="google-site-verification" content="U4YrqER9G2n-bcwkgtKRQiDOAAUA-qO2KWw6iXLqFi4" />
 <?php
-    $__script_slug = basename($_SERVER['PHP_SELF'], '.php');
+    $__script_slug = basename($_SERVER['SCRIPT_NAME'], '.php');
     $__noindex_pages = ['thankyou', 'ear-old'];
     $__robots_content = in_array($__script_slug, $__noindex_pages, true) ? 'noindex, follow' : 'index, follow';
-    if ($__script_slug === 'index') {
+    if (!empty($current_post['slug']) || $__script_slug === 'blog-post') {
+        $__post_slug = !empty($current_post['slug']) ? $current_post['slug'] : (!empty($_GET['slug']) ? trim($_GET['slug']) : '');
+        if ($__post_slug === '' && !empty($_SERVER['REQUEST_URI'])) {
+            $__req_path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+            if (preg_match('#/blog-post/([^/]+)/?$#', $__req_path, $__m)) {
+                $__post_slug = urldecode($__m[1]);
+            }
+        }
+        $__canonical_url = $__post_slug !== ''
+            ? 'https://drarungoel.com/blog-post/' . rawurlencode($__post_slug)
+            : 'https://drarungoel.com/blog';
+    } elseif ($__script_slug === 'index') {
         $__canonical_url = 'https://drarungoel.com/';
-    } elseif ($__script_slug === 'blog-post' && !empty($_GET['slug'])) {
-        $__canonical_url = 'https://drarungoel.com/blog-post?slug=' . rawurlencode(trim($_GET['slug']));
     } else {
         $__canonical_url = 'https://drarungoel.com/' . $__script_slug;
     }

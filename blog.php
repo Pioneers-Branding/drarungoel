@@ -344,7 +344,7 @@
                 <?php foreach ($blog_posts as $post): ?>
                     <div class="col-lg-4 col-md-6 blog-card-col" data-category="<?php echo htmlspecialchars($post['category']); ?>">
                         <article class="blog-card">
-                            <a href="blog-post.php?slug=<?php echo urlencode($post['slug']); ?>" class="blog-card-link">
+                            <a href="blog-post/<?php echo urlencode($post['slug']); ?>" class="blog-card-link">
                                 <div class="blog-card-img-wrap">
                                     <img src="<?php echo htmlspecialchars($post['image']); ?>" alt="<?php echo htmlspecialchars($post['title']); ?>">
                                     <div class="blog-card-badge">
