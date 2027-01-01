@@ -26,7 +26,7 @@
                                         </div>
                                         <div class="info">
                                             <h5>Phone:</h5>
-                                             <a href="tel:+91  9548508510"><span> 9548508510,</span>  <a href="tel:+91  7500035597"><span> 7500035597,</span> <br> <a href="tel:+91 0121-2663945"><span>+91 0121-2663945</span></a>
+                                             <a href="tel:+91  9548508510"><span> 9548508510,</span>  <a href="tel:+91  9520025484"><span> 9520025484,</span> <br> <a href="tel:+91 0121-2663945"><span>+91 0121-2663945</span></a>
                                         </div>
                                     </li>
                                 </ul>

@@ -129,7 +129,7 @@
                             <ul>
                                 <li>
                                     <span>Phone</span>
-                                             <a href="tel:+91 7500035597"><span>+91 7500035597</span></a>
+                                             <a href="tel:+91 9520025484"><span>+91 9520025484</span></a>
                                 </li>
                             </ul>
                         </div>
@@ -220,7 +220,7 @@
                             <ul>
                                 <li>
                                     <h5><i class="flaticon-call"></i> Phone</h5>
-                                <a href="tel:9548508510"><span>9548508510 </span>, <a href="tel: 7500035597"><span>7500035597</span></a>
+                                <a href="tel:9548508510"><span>9548508510 </span>, <a href="tel: 9520025484"><span>9520025484</span></a>
                                 </li>
                                 <li>
                                     <h5><i class="flaticon-email"></i> Email</h5>

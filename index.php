@@ -916,7 +916,7 @@
                         <span class="home-faq-icon"><i class="fas fa-chevron-down"></i></span>
                     </button>
                     <div class="home-faq-answer">
-                        You can book an appointment online through our Contact Us page, submit a callback request on any treatment page, or call our clinic directly at +91 9548508510, +91 7500035597, or +91 0121-2663945 (Monday to Saturday, 10:00 AM to 6:00 PM).
+                        You can book an appointment online through our Contact Us page, submit a callback request on any treatment page, or call our clinic directly at +91 9548508510, +91 9520025484, or +91 0121-2663945 (Monday to Saturday, 10:00 AM to 6:00 PM).
                     </div>
                 </div>
             </div>

@@ -395,7 +395,7 @@
                         <div>
                             <h5 style="margin-bottom: 4px; font-weight: 700; color: #004264;">Phone</h5>
                             <a href="tel:+919548508510" style="color: #475569;">+91 9548508510</a>,
-                            <a href="tel:+917500035597" style="color: #475569;">+91 7500035597</a>
+                            <a href="tel:+919520025484" style="color: #475569;">+91 9520025484</a>
                         </div>
                     </div>
                     <div class="blog-info-tile">
