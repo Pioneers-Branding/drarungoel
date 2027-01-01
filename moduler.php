@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-        content="Explore top-tier ear care services in Meerut with Dr. Arun Goel. From hearing loss treatment to advanced cochlear implants, receive personalized care for all ear conditions.">
+        content="See the modular operating theatre used for ear, nose and throat surgery at Dr. Goel's ENT Superspeciality Centre in Meerut.">
     <meta name="Title" content="Comprehensive Ear Care by Dr. Arun Goel in Meerut">
 
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/linuxguist/faqa@main/styles.css">
@@ -16,7 +16,7 @@
 
 
     <!-- ========== Page Title ========== -->
-    <title>moduler ot</title>
+    <title>Modular Operating Theatre in Meerut | Dr. Arun Goel</title>
 
     <?php include('header-link.php'); ?>
 
@@ -143,9 +143,9 @@
                 <!--</div>-->
                 <br> 
                 <div style=" background:#fff; padding:18px; padding-left:55px; border-radius:20px ; box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;">
-                <h1 style="font-size: 40px; color: #fff">
+                <h2 style="font-size: 40px; color: #fff">
                   <a href="#">Book an Appointment </a>
-                </h1>
+                </h2>
 
                 <!--<div class="form col-md-12 align-self-end ">-->
                 <form

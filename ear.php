@@ -16,7 +16,7 @@
 
 
     <!-- ========== Page Title ========== -->
-    <title>Ear</title>
+    <title>Ear Care and Treatment in Meerut | Dr. Arun Goel</title>
 
     <?php include('header-link.php'); ?>
 
@@ -140,9 +140,9 @@
                 <!--</div>-->
                 <br> 
                 <div style=" background:#fff; padding:18px; padding-left:55px; border-radius:20px ; box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;">
-                <h1 style="font-size: 40px; color: #fff">
+                <h2 style="font-size: 40px; color: #fff">
                   <a href="#">Book an Appointment </a>
-                </h1>
+                </h2>
 
                 <!--<div class="form col-md-12 align-self-end ">-->
                 <form accept-charset='UTF-8' action='https://app.formester.com/forms/930a6fb1-5552-4bc5-96f3-cbd3702df31a/submissions' method='POST'>

@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-        content="Explore top-tier ear care services in Meerut with Dr. Arun Goel. From hearing loss treatment to advanced cochlear implants, receive personalized care for all ear conditions.">
+        content="Visit the ENT OPD at Dr. Goel's ENT Superspeciality Centre, Meerut. Consult Dr. Arun Goel for ear, nose and throat problems and book your appointment.">
     <meta name="Title" content="Comprehensive Ear Care by Dr. Arun Goel in Meerut">
 
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/linuxguist/faqa@main/styles.css">
@@ -16,7 +16,7 @@
 
 
     <!-- ========== Page Title ========== -->
-    <title>OPD</title>
+    <title>ENT OPD in Meerut | Dr. Arun Goel</title>
 
     <?php include('header-link.php'); ?>
 
@@ -128,7 +128,7 @@
             <div class="row">
               <div class="col-lg-7">
                 <h1 style="font-size: 40px;">
-                  <a href="#" style="color:#ff3f1e !important">Introduction</a>
+                  <a href="#" style="color:#ff3f1e !important">ENT OPD at Dr. Goel's Centre, Meerut</a>
                 </h1><br>
                <p style="color:#fff; font-size:17px">Welcome to Dr. Goel's ENT Superspeciality Centre, Meerut's premier destination for advanced ear, nose, and throat healthcare. Led by the esteemed Dr. Arun Goel, a renowned ENT specialist since 1998, our centre is synonymous with excellence in patient-centred care and innovative medical practices.</p>
                 <!--<div class="ivf_sec taining-list-block">-->
@@ -143,9 +143,9 @@
                 <!--</div>-->
                 <br>  <br>
                 <div style=" background:#fff; padding:18px; padding-left:55px; border-radius:20px ; box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;">
-                <h1 style="font-size: 40px; color: #fff">
+                <h2 style="font-size: 40px; color: #fff">
                   <a href="#">Book an Appointment </a>
-                </h1>
+                </h2>
 
                 <!--<div class="form col-md-12 align-self-end ">-->
                 <form

@@ -65,7 +65,7 @@
             <div class="double-items">
                 <div class="row align-center">
                     <div class="col-lg-6 info">
-                        <h2 class="wow fadeInDown" data-wow-duration="1s" style="color: #004264;">Dr. Arun Goel –  <strong style="color: #ff3f1e;">Premier ENT Specialist in Meerut</strong></h2>
+                        <h1 class="h2 wow fadeInDown" data-wow-duration="1s" style="color: #004264;">Dr. Arun Goel –  <strong style="color: #ff3f1e;">Premier ENT Specialist in Meerut</strong></h1>
                         <p class="wow fadeInLeft" data-wow-duration="1.5s">
                             Welcome to the premier ENT care destination in Meerut, led by the esteemed Dr. Arun Goel. With over two decades of experience in ENT care and a pioneering role in cochlear implant surgery, Dr. Goel is your trusted partner in achieving optimal ear, nose, and throat health.
                         </p>
