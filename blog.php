@@ -442,7 +442,7 @@
                                     <div class="form-group" style="display: flex; align-items: flex-start; gap: 8px; margin-bottom: 15px;">
                                         <input type="checkbox" id="dpdp-consent-blog" name="dpdp_consent" required style="width: auto; height: auto; margin-top: 4px; flex-shrink: 0;">
                                         <label for="dpdp-consent-blog" style="font-size: 13px; line-height: 1.4; color: #333; font-weight: 400; margin: 0;">
-                                            I consent to the collection and processing of my personal data for appointment &amp; enquiry purposes in accordance with the <a href="privacy-policy.php" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
+                                            I consent to the collection and processing of my personal data for appointment &amp; enquiry purposes in accordance with the <a href="privacy-policy" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
                                         </label>
                                     </div>
                                 </div>

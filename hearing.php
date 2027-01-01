@@ -130,7 +130,7 @@
                 <h1 style="font-size: 40px;">
                   <a href="#" style="color:#ff3f1e !important">Hearing, Vertigo, and Speech Clinic</a>
                 </h1>
-               <p style="color:#fff; font-size:17px">Welcome to the specialised Hearing, Vertigo, and Speech Clinic at Dr. Goel's ENT Superspeciality Centre. Our clinic is a hub of expertise in managing and treating conditions related to hearing, balance disorders, and speech challenges. Under the guidance of Dr. Arun Goel, a pioneer in ENT care, we bring together advanced technology and experienced professionals to provide comprehensive care for these interconnected areas of ENT health.</p>
+               <p style="color:#fff; font-size:17px">Welcome to the specialised Hearing, Vertigo, and Speech Clinic at Dr. Goel's ENT Superspeciality Centre. We treat conditions related to hearing, balance disorders, and speech challenges. Under the guidance of Dr. Arun Goel, we bring together advanced technology and experienced professionals to provide comprehensive care for these interconnected areas of ENT health.</p>
                 <!--<div class="ivf_sec taining-list-block">-->
                 <!--  <ul>-->
                 <!--    <li>Stimulation protocol</li>-->
@@ -181,7 +181,7 @@
                   <div style="display: flex; align-items: flex-start; gap: 8px; margin-top: 10px; margin-bottom: 12px;">
                     <input type="checkbox" id="dpdp-consent" name="dpdp_consent" required style="width: auto; height: auto; margin-top: 4px; flex-shrink: 0;" />
                     <label for="dpdp-consent" style="font-size: 12px; line-height: 1.4; color: #333; font-weight: 400; margin: 0;">
-                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy.php" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
+                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
                     </label>
                   </div>                  <button
                     class="btn text-light formBtn1"
@@ -198,7 +198,7 @@
               <div class="col-lg-5">
                 <div class="info">
                   <div class="thumb pt-5">
-                   <img src="assets/img/speech_png-removebg-preview7.png" class="" alt="Thumb">
+                   <img src="assets/img/speech_png-removebg-preview7.png" class="" alt="">
                   </div>
                 </div>
               </div>
@@ -217,7 +217,7 @@
             <div class="row">
                 <div class="col-lg-12 info">
                     <!--<div class="thumb">-->
-                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="Thumb">-->
+                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="">-->
 
                     <!--    <div class="title">-->
                     <!--        <h3>Dr. Arun Goel Conducting Ear Examination in Meeruty</h3>-->
@@ -237,12 +237,12 @@
                          <div class="row">
                         <div class="col-lg-8">
                         <!--<h3>Conditions and Details</h3>-->
-                        <!--<p>Our Outpatient Department (OPD) is designed to cater to various ENT needs, featuring cutting-edge facilities and a team of dedicated professionals. We offer comprehensive diagnostic and therapeutic services with a holistic approach encompassing all patient health and well-being aspects.</p>-->
+                        <!--<p>Our Outpatient Department (OPD) is designed to cater to various ENT needs, featuring modern facilities and a team of dedicated professionals. We offer comprehensive diagnostic and therapeutic services with a holistic approach encompassing all patient health and well-being aspects.</p>-->
                        <br>
                         <!--<p>At Dr Goel's ENT Superspeciality Centre, we prioritise patient education and informed decision-making, extending our care beyond treatment to preventive measures. Our commitment to excellence and preventive healthcare sets us apart in the Meerut medical community.</p>-->
                         <ul>
                             <li><b>Hearing Clinic:</b> Our hearing clinic has the latest diagnostic tools to assess and treat various forms of hearing loss. We ensure precise diagnosis and effective treatment plans, from simple hearing tests to complex audiological evaluations.</li>
-                            <li><b>Vertigo Clinic:</b> The vertigo clinic focuses on diagnosing and treating balance disorders. We use state-of-the-art diagnostic methods to understand the root causes of vertigo and offer tailored treatments to alleviate symptoms and improve quality of life.</li>
+                            <li><b>Vertigo Clinic:</b> The vertigo clinic focuses on diagnosing and treating balance disorders. We use modern diagnostic methods to understand the root causes of vertigo and offer tailored treatments to alleviate symptoms and improve quality of life.</li>
                             <li><b>Speech Clinic:</b> Our speech clinic addresses a range of speech and language disorders. Personalised therapy sessions help patients overcome communication challenges, enhancing their speech clarity and confidence.</li>
                            
                         </ul>
@@ -250,7 +250,7 @@
                       </div>
                        <div class="col-lg-4">
                            <div class="">
-                         <img src="assets/img/ear-service-2nd_11zon.webp"  class="image-container" alt="Thumb" style="border-radius: 16px;  ">
+                         <img src="assets/img/ear-service-2nd_11zon.webp"  class="image-container" alt="" style="border-radius: 16px;  ">
                        </div>
                        </div>
                       </div>
@@ -258,9 +258,9 @@
                         <p>At Dr. Goel's ENT Superspeciality Centre, we are committed to providing targeted solutions for hearing, vertigo, and speech issues. Our clinic stands out for its integrated approach, ensuring that each patient receives the focused care they need for their specific condition.</p>
                         
                         <h3>Why Choose Our Clinic?</h3>
-                        <p>At Dr. Goel's ENT Superspeciality Centre, the Hearing, Vertigo, and Speech Clinic stands out for several reasons, making it a preferred choice for patients seeking specialised ENT care:</p>
+                        <p>At Dr. Goel's ENT Superspeciality Centre, the Hearing, Vertigo, and Speech Clinic offers:</p>
                         <ul>
-                            <li><b>Hearing Assessments:</b> Our state-of-the-art audiometry and impedance audiometry facilities enable us to conduct precise hearing evaluations. These tests are essential for diagnosing the degree and type of hearing loss, helping us create customised treatment plans for each patient.</li>
+                            <li><b>Hearing Assessments:</b> Our modern audiometry and impedance audiometry facilities enable us to conduct precise hearing evaluations. These tests are essential for diagnosing the degree and type of hearing loss, helping us create customised treatment plans for each patient.</li>
                             <li><b>OAE and BERA Tests:</b> We utilise Otoacoustic Emissions (OAE) and Brainstem Evoked Response Audiometry (BERA) tests for advanced auditory assessments. These tests are crucial for detecting hearing loss in infants, young children, and adults with hearing and balance disorders.</li>
                             <li><b>Nasal and Throat Endoscopy:</b> Our clinic is equipped with modern endoscopic technology for thoroughly examining nasal passages, sinuses, and the throat. This is vital for diagnosing sinusitis, nasal polyps, and throat infections.</li>
                         </ul>
@@ -308,7 +308,7 @@
                         </div>
                        <!--  <div class="col-lg-4">-->
                        <!--       <div class="pt-5">-->
-                       <!--  <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="Thumb" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">-->
+                       <!--  <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">-->
                        <!--</div>-->
                        <!--      </div>-->
              </div>

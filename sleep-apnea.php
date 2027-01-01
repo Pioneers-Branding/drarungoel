@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-        content="Dr. Arun Goel offers advanced treatment for sleep apnea and snoring in Meerut. Experience improved sleep and health with expert care and state-of-the-art solutions">
+        content="Loud snoring, pauses in breathing or tired all day? See the signs of sleep apnea and the treatment choices at Dr. Arun Goel's ENT clinic in Meerut.">
     <meta name="Title" content="Effective Sleep Apnea and Snoring Solutions in Meerut - Dr. Arun Goel">
 
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/linuxguist/faqa@main/styles.css">
@@ -16,7 +16,7 @@
 
 
     <!-- ========== Page Title ========== -->
-    <title>Sleep Apnea and Snoring</title>
+    <title>Snoring and Sleep Apnea Treatment in Meerut | Dr. Goel</title>
 
     <?php include('header-link.php'); ?>
 
@@ -123,10 +123,8 @@
           <div class="col-lg-12 mt-5 mb-5">
             <div class="row">
               <div class="col-lg-7">
-                <h1 style="font-size: 40px;">
-                  <a href="#" style="color:#ff3f1e !important">Advanced Treatment for Sleep Apnea and Snoring in Meerut by Dr. Arun Goel</a>
-                </h1>
-               <p style="color:#fff; font-size:17px">At Dr. Arun Goel's ENT Clinic, we provide comprehensive solutions for sleep apnea and snoring, which can greatly affect one’s health and quality of life. Utilizing the latest technology and personalized treatment plans, we aim to address the root causes of these conditions, ensuring restful sleep for our patients.</p>
+                <h1 style="font-size: 40px; font-weight:700; color:#ff3f1e">Snoring and sleep apnea treatment in Meerut</h1>
+               <p style="color:#fff; font-size:17px">At Dr. Arun Goel's ENT Clinic, we provide comprehensive solutions for sleep apnea and snoring, which can greatly affect one’s health and quality of life. Utilizing the latest technology and personalized treatment plans, we look for the cause first and then choose the treatment.</p>
                 <!--<div class="ivf_sec taining-list-block">-->
                 <!--  <ul>-->
                 <!--    <li>Stimulation protocol</li>-->
@@ -140,7 +138,7 @@
                 <br> 
                 <div style=" background:#fff; padding:18px; padding-left:55px; border-radius:20px ; box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;">
                 <h2 style="font-size: 40px; color: #fff">
-                  <a href="#">Book an Appointment </a>
+                  <span style="color:#232f3f; font-weight:700">Book an Appointment</span>
                 </h2>
 
                 <!--<div class="form col-md-12 align-self-end ">-->
@@ -173,7 +171,7 @@
                   <div style="display: flex; align-items: flex-start; gap: 8px; margin-top: 10px; margin-bottom: 12px;">
                     <input type="checkbox" id="dpdp-consent" name="dpdp_consent" required style="width: auto; height: auto; margin-top: 4px; flex-shrink: 0;" />
                     <label for="dpdp-consent" style="font-size: 12px; line-height: 1.4; color: #333; font-weight: 400; margin: 0;">
-                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy.php" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
+                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
                     </label>
                   </div>                  <button
                     class="btn text-light formBtn1"
@@ -190,7 +188,7 @@
               <div class="col-lg-5">
                 <div class="info">
                   <div class="thumb pt-5">
-                   <img src="assets/img/sleep-apnea7.png" class="" alt="Thumb">
+                   <img src="assets/img/sleep-apnea7.png" class="" alt="">
                   </div>
                 </div>
               </div>
@@ -209,7 +207,7 @@
             <div class="row">
                 <div class="col-lg-12 info">
                     <!--<div class="thumb">-->
-                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="Thumb">-->
+                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="">-->
 
                     <!--    <div class="title">-->
                     <!--        <h3>Dr. Arun Goel Conducting Ear Examination in Meeruty</h3>-->
@@ -240,7 +238,7 @@
                       </div>
                        <div class="col-lg-4">
                            <div class="pt-5 mt-5">
-                         <img src="assets/img/Sleep apnea_11zon.webp"  class="image-container" alt="Thumb" style="border-radius: 16px;  ">
+                         <img src="assets/img/Sleep apnea_11zon.webp"  class="image-container" alt="" style="border-radius: 16px;  ">
                        </div>
                        </div>
                       </div>
@@ -252,7 +250,7 @@
                             <li>Uvulopalatopharyngoplasty (UPPP) is a common procedure for obstructive sleep apnea to remove excess tissue in the throat.</li>
                             <li>For patients with nasal obstructions, procedures like septoplasty or turbinate reduction can provide significant relief.</li>
                             <li>Continuous Positive Airway Pressure (CPAP) therapy is often recommended for moderate to severe sleep apnea.</li>
-                            <li>Dr. Goel ensures a comprehensive approach, including lifestyle modification advice alongside surgical options.</li>
+                            <li>Losing weight, sleeping on your side and less alcohol can help, and many people need a CPAP machine. (<a href="https://www.nhs.uk/conditions/sleep-apnoea/" target="_blank" rel="noopener">NHS: sleep apnoea</a>)</li>
                         </ul>
 
                 </div>
@@ -269,7 +267,7 @@
                             <div class="col-lg-8">
                             <div class="info-box">
                                 <h3 style="font-weight:600">Why Choose Dr. Goel</h3>
-                                <h4>Why Meerut Prefers Dr. Goel for Sleep Apnea and Snoring Treatment</h4>
+                                <h4>How Dr. Arun Goel works</h4>
                                 <ul>
                                     <li>
                                         <h5>Expertise</h5>
@@ -306,7 +304,7 @@
                         </div>
                          <div class="col-lg-4">
                               <div class="pt-5">
-                         <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="Thumb" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">
+                         <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">
                        </div>
                              </div>
              </div>

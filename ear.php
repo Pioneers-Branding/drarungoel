@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-        content="Explore top-tier ear care services in Meerut with Dr. Arun Goel. From hearing loss treatment to advanced cochlear implants, receive personalized care for all ear conditions.">
+        content="Ear pain, wax, discharge, a hole in the eardrum or hearing loss? See what Dr. Arun Goel checks and treats at his ENT clinic in Meerut.">
     <meta name="Title" content="Comprehensive Ear Care by Dr. Arun Goel in Meerut">
 
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/linuxguist/faqa@main/styles.css">
@@ -124,10 +124,8 @@
           <div class="col-lg-12 mt-5 mb-5">
             <div class="row">
               <div class="col-lg-7">
-                <h1 style="font-size: 40px;">
-                  <a href="#" style="color:#ff3f1e !important">Expert Ear Care Services in Meerut by Dr. Arun Goel</a>
-                </h1>
-               <p style="color:#fff; font-size:17px">Dr. Arun Goel's ENT Clinic is a hub of excellence for ear care in Meerut. With a commitment to providing comprehensive diagnosis and treatment for a wide range of ear conditions, Dr. Goel and his team offer personalized care, ensuring that each patient receives the best possible outcomes.</p>
+                <h1 style="font-size: 40px; font-weight:700; color:#ff3f1e">Ear care and treatment in Meerut</h1>
+               <p style="color:#fff; font-size:17px">Dr. Arun Goel's ENT Clinic in Meerut treats ear infections, ear wax, a hole in the eardrum, tinnitus and hearing loss in adults and children. Most ear problems need a look inside the ear and a hearing test before treatment is chosen.</p>
                 <!--<div class="ivf_sec taining-list-block">-->
                 <!--  <ul>-->
                 <!--    <li>Stimulation protocol</li>-->
@@ -141,7 +139,7 @@
                 <br> 
                 <div style=" background:#fff; padding:18px; padding-left:55px; border-radius:20px ; box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;">
                 <h2 style="font-size: 40px; color: #fff">
-                  <a href="#">Book an Appointment </a>
+                  <span style="color:#232f3f; font-weight:700">Book an Appointment</span>
                 </h2>
 
                 <!--<div class="form col-md-12 align-self-end ">-->
@@ -173,7 +171,7 @@
                   <div style="display: flex; align-items: flex-start; gap: 8px; margin-top: 10px; margin-bottom: 12px;">
                     <input type="checkbox" id="dpdp-consent" name="dpdp_consent" required style="width: auto; height: auto; margin-top: 4px; flex-shrink: 0;" />
                     <label for="dpdp-consent" style="font-size: 12px; line-height: 1.4; color: #333; font-weight: 400; margin: 0;">
-                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy.php" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
+                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
                     </label>
                   </div>                  <button
                     class="btn text-light formBtn1"
@@ -190,7 +188,7 @@
               <div class="col-lg-5">
                 <div class="info">
                   <div class="thumb pt-5">
-                   <img src="assets/img/banner7.png" class="" alt="Thumb">
+                   <img src="assets/img/banner7.png" class="" alt="">
                   </div>
                 </div>
               </div>
@@ -209,7 +207,7 @@
             <div class="row">
                 <div class="col-lg-12 info">
                     <!--<div class="thumb">-->
-                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="Thumb">-->
+                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="">-->
 
                     <!--    <div class="title">-->
                     <!--        <h3>Dr. Arun Goel Conducting Ear Examination in Meeruty</h3>-->
@@ -232,35 +230,39 @@
                         <h4>Understanding Ear Conditions and Their Impact</h4>
                         <ul>
                             <li>Ear conditions can range from common infections to complex hearing disorders.</li>
-                            <li>In Meerut, ear infections are prevalent, especially among children, due to environmental
-                                factors and hygiene practices.</li>
-                            <li>Hearing loss is another significant concern, with a notable percentage of Meerut's
-                                population affected due to various factors, including noise pollution and aging.</li>
+                            <li>Ear infections are common, especially in children.</li>
+                            <li>Hearing loss can come on slowly with age or loud noise, or from something treatable such as ear wax or an infection.</li>
                             <li>Tinnitus, characterized by a persistent ringing in the ears, is also frequently
                                 encountered
                                 in Dr. Goel's clinic.</li>
-                            <li>Dr. Goel utilizes state-of-the-art diagnostic tools to accurately assess and diagnose
+                            <li>Dr. Goel utilizes modern diagnostic tools to accurately assess and diagnose
                                 ear
                                 conditions, ensuring targeted treatment.</li>
                         </ul>
                       </div>
                        <div class="col-lg-4">
                            <div class="pt-5 mt-5">
-                         <img src="assets/img/understanding of ear_11zon.webp"  class="image-container" alt="Thumb" style="border-radius: 16px;  ">
+                         <img src="assets/img/understanding of ear_11zon.webp"  class="image-container" alt="" style="border-radius: 16px;  ">
                        </div>
                        </div>
                       </div>
                        
+                        <h3 id="ear-wax">Ear wax: what to do and what to avoid</h3>
+                        <p>Ear wax usually falls out on its own. If it blocks the ear you may feel fullness, dull hearing, ringing or dizziness. Do not push cotton buds or any object into the ear: it packs the wax deeper. Ear candles do not work.</p>
+                        <ul>
+                            <li>A few drops of olive oil for 3 to 5 days can soften the wax. Do not use drops if you have, or may have, a hole in the eardrum.</li>
+                            <li>See an ENT doctor if the ear is still blocked after 5 days, or is badly blocked. The wax can be removed with suction, a small instrument or by flushing it with water. This is usually painless.</li>
+                            <li><strong>Get help the same day if hearing drops suddenly in one or both ears.</strong> Do not wait to see if it is only wax.</li>
+                        </ul>
+                        <p>Sources: <a href="https://www.nhs.uk/conditions/earwax-build-up/" target="_blank" rel="noopener">NHS, earwax build-up</a> and <a href="https://www.nhs.uk/conditions/hearing-loss/" target="_blank" rel="noopener">NHS, hearing loss</a>.</p>
                         <h3>Surgery and Treatment</h3>
                         <h4>Advanced Surgical Care for Ear Conditions by Dr. Arun Goel</h4>
                         <ul>
                             <li>Dr. Goel's surgical expertise encompasses a wide range of procedures, from tympanoplasty
                                 for
                                 repairing perforated eardrums to advanced cochlear implant surgeries.</li>
-                            <li>Cochlear implant surgery is a highlight of Dr. Goel's practice, offering a life-changing
-                                solution for patients with profound hearing loss.</li>
-                            <li>The surgical process is meticulous, with Dr. Goel employing the latest techniques and
-                                technology to ensure successful outcomes.</li>
+                            <li>Cochlear implant surgery is a highlight of Dr. Goel's practice, for people with severe or profound hearing loss. Read about <a href="cochlear-implant">cochlear implants: who they help and the steps</a>.</li>
+                            <li>Every operation has risks. Dr. Goel explains them, and the other choices, before you decide.</li>
                             <li>Post-operative care and rehabilitation are integral parts of the treatment, with Dr.
                                 Goel
                                 and his team providing comprehensive support.</li>
@@ -280,20 +282,19 @@
                             <div class="col-lg-8">
                             <div class="info-box">
                                 <h3 style="font-weight:600">Why Choose Dr. Goel</h3>
-                                <h4>Why Dr. Arun Goel is the Preferred Ear Specialist in Meerut</h4>
+                                <h4>How Dr. Arun Goel works</h4>
                                 <ul>
                                     <li>
                                         <h5>Experience and Expertise</h5>
                                         <p>
                                             Dr. Goel's extensive experience and deep understanding of ear conditions
-                                            make
-                                            him a trusted name in Meerut.
+                                            go back to 1998.
                                         </p>
                                     </li>
                                     <li>
                                         <h5>Advanced Technology</h5>
                                         <p>
-                                            The clinic is equipped with cutting-edge diagnostic and surgical tools,
+                                            The clinic is equipped with modern diagnostic and surgical tools,
                                             ensuring
                                             precision and safety.
                                         </p>
@@ -307,11 +308,9 @@
                                         </p>
                                     </li>
                                     <li>
-                                        <h5>Pioneer in Cochlear Implants</h5>
+                                        <h5>Cochlear Implants</h5>
                                         <p>
-                                            Dr. Goel's pioneering work in cochlear implants has restored hearing for
-                                            many in
-                                            Meerut.
+                                            Dr. Goel has done more than 100 cochlear implants in children.
                                         </p>
                                     </li>
                                 </ul>
@@ -320,7 +319,7 @@
                         </div>
                          <div class="col-lg-4">
                               <div class="pt-5">
-                         <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="Thumb" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">
+                         <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">
                        </div>
                              </div>
              </div>
@@ -371,7 +370,7 @@
                                                 surgery?</b></button>
                                         <div class="panel" style="display: none;">
                                             <div class="paragraphs" id="myDiv_id3"></div>
-                                            <p id="paragraph_id3" style="display: none;">Yes, Dr. Goel is a leading cochlear implant surgeon in Meerut, offering this advanced procedure to suitable candidates.
+                                            <p id="paragraph_id3" style="display: none;">Yes. Dr. Goel does cochlear implant surgery for suitable patients, after hearing tests and scans.
 
 
 

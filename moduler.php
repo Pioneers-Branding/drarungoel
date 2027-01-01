@@ -130,7 +130,7 @@
                 <h1 style="font-size: 40px;">
                   <a href="#" style="color:#ff3f1e !important">Introduction to Our Modular Operating Theatre</a>
                 </h1>
-               <p style="color:#fff; font-size:17px">Welcome to the state-of-the-art Modular Operating Theatre (OT) at Dr. Goel's ENT Superspeciality Centre. Our modular OT represents the pinnacle of surgical innovation and safety in ENT. Designed to meet international standards, it provides an optimal environment for a wide range of ENT procedures, ensuring the highest level of patient care and surgical excellence.</p>
+               <p style="color:#fff; font-size:17px">Welcome to the modern Modular Operating Theatre (OT) at Dr. Goel's ENT Superspeciality Centre. Our modular OT is where we do ear, nose and throat surgery. Designed to meet international standards, it provides an optimal environment for a wide range of ENT procedures, ensuring the highest level of patient care and surgical excellence.</p>
                 <!--<div class="ivf_sec taining-list-block">-->
                 <!--  <ul>-->
                 <!--    <li>Stimulation protocol</li>-->
@@ -181,7 +181,7 @@
                   <div style="display: flex; align-items: flex-start; gap: 8px; margin-top: 10px; margin-bottom: 12px;">
                     <input type="checkbox" id="dpdp-consent" name="dpdp_consent" required style="width: auto; height: auto; margin-top: 4px; flex-shrink: 0;" />
                     <label for="dpdp-consent" style="font-size: 12px; line-height: 1.4; color: #333; font-weight: 400; margin: 0;">
-                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy.php" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
+                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
                     </label>
                   </div>                  <button
                     class="btn text-light formBtn1"
@@ -198,7 +198,7 @@
               <div class="col-lg-5">
                 <div class="info">
                   <div class="thumb pt-5">
-                   <img src="assets/img/ot-banner.png" class="" alt="Thumb">
+                   <img src="assets/img/ot-banner.png" class="" alt="">
                   </div>
                 </div>
               </div>
@@ -217,7 +217,7 @@
             <div class="row">
                 <div class="col-lg-12 info">
                     <!--<div class="thumb">-->
-                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="Thumb">-->
+                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="">-->
 
                     <!--    <div class="title">-->
                     <!--        <h3>Dr. Arun Goel Conducting Ear Examination in Meeruty</h3>-->
@@ -237,12 +237,12 @@
                          <div class="row">
                         <div class="col-lg-8">
                         <!--<h3>Conditions and Details</h3>-->
-                        <!--<p>Our Outpatient Department (OPD) is designed to cater to various ENT needs, featuring cutting-edge facilities and a team of dedicated professionals. We offer comprehensive diagnostic and therapeutic services with a holistic approach encompassing all patient health and well-being aspects.</p>-->
+                        <!--<p>Our Outpatient Department (OPD) is designed to cater to various ENT needs, featuring modern facilities and a team of dedicated professionals. We offer comprehensive diagnostic and therapeutic services with a holistic approach encompassing all patient health and well-being aspects.</p>-->
                        <br>
                         <!--<p>At Dr Goel's ENT Superspeciality Centre, we prioritise patient education and informed decision-making, extending our care beyond treatment to preventive measures. Our commitment to excellence and preventive healthcare sets us apart in the Meerut medical community.</p>-->
-                       <h3>Why Our Modular OT Stands Out</h3>
+                       <h3>Why Our Modular OT Helps</h3>
                         <ul>
-                            <li><b>Advanced Surgical Environment:</b> Our modular OT has cutting-edge technology and instrumentation. This advanced setup allows for precise and minimally invasive ENT surgeries, reducing patient recovery time and improving surgical outcomes.</li>
+                            <li><b>Advanced Surgical Environment:</b> Our modular OT has modern technology and instrumentation. This advanced setup allows for precise and minimally invasive ENT surgeries, reducing patient recovery time and improving surgical outcomes.</li>
                             <li><b>Sterile and Controlled Atmosphere:</b> The modular design ensures a highly sterile environment, which is crucial for preventing infections and ensuring patient safety. The controlled atmosphere, with regulated airflow, temperature, and humidity, further enhances the safety and effectiveness of surgical procedures.</li>
                             <li><b>Integrated Facilities:</b> The OT features integrated diagnostic and monitoring equipment, allowing surgeons to perform complex procedures more efficiently and accurately. This integration ensures that all necessary tools and data are readily accessible to the surgical team.</li>
                             <li><b>Patient Comfort and Safety:</b> Patient comfort and safety are at the forefront of our modular OT design. From pre-operative preparation to post-operative recovery, every aspect of the patient experience is carefully managed to ensure comfort and promote healing.</li>
@@ -253,7 +253,7 @@
                        <div class="col-lg-4">
                            <br><br>
                            <div class="">
-                         <img src="assets/img/Ot-service_11zon.webp"  class="image-container" alt="Thumb" style="border-radius: 16px;  ">
+                         <img src="assets/img/Ot-service_11zon.webp"  class="image-container" alt="" style="border-radius: 16px;  ">
                        </div>
                        </div>
                       </div>
@@ -271,7 +271,7 @@
  
                      <h5>During the Surgery:</h5>
                         <ul>
-                            <li><b>Real-Time Monitoring:</b> Our state-of-the-art monitoring systems allow for constant observation of vital signs and surgical progress, ensuring patient safety throughout the procedure.</li>
+                            <li><b>Real-Time Monitoring:</b> Our modern monitoring systems allow for constant observation of vital signs and surgical progress, ensuring patient safety throughout the procedure.</li>
                             <li><b>Expert Care:</b> The surgical team, led by experienced ENT specialists, provides meticulous attention to every detail of the surgery, ensuring precision and care.</li>
                         </ul>
                         
@@ -323,7 +323,7 @@
 
                        <!--  <div class="col-lg-4">-->
                        <!--       <div class="pt-5">-->
-                       <!--  <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="Thumb" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">-->
+                       <!--  <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">-->
                        <!--</div>-->
                        <!--      </div>-->
              </div>

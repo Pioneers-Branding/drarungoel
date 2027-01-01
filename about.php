@@ -6,15 +6,15 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Learn about Dr. Arun Goel, Meerut's distinguished ENT surgeon with a legacy of excellence in ear, nose, and throat care. Discover his journey, expertise, and commitment to patient well-being.">
-    <meta name="Title" content=" Dr. Arun Goel - Esteemed ENT Surgeon in Meerut">
+    <meta name="description" content="Dr. Arun Goel trained at LLRM Medical College, Meerut, worked in Mumbai and has run his ENT clinic in Meerut since 1998. Read about his training and work.">
+    <meta name="Title" content="About Dr. Arun Goel, ENT surgeon in Meerut">
 
 
    
 
 
     <!-- ========== Page Title ========== -->
-    <title>Dr. Arun Goel - Leading ENT Specialist & Cochlear Implant Surgeon in Meerut</title>
+    <title>About Dr. Arun Goel | MBBS, MS ENT, Meerut</title>
 
      <?php include('header-link.php'); ?>
  
@@ -122,28 +122,16 @@
 
                <div class="col-lg-6 thumb">
                    <div class="thumb-box">
-                       <img src="assets/img/about-img_11zon.webp" alt="Thumb" style="border-radius:15px">
-                       <div class="intro-video">
-                           <div class="video">
-                               <a href="" class="popup-youtube relative theme video-play-button item-center" data-abc="true">
-                                   <i class="fa fa-play"></i>
-                               </a>
-                           </div>
-                           <div class="content">
-                               <h5>Let’s see our intro video</h5>
-                               <p>
-                                   If your smile is not becoming to you, then you should be coming.
-                               </p>
-                           </div>
-                       </div>
+                       <img src="assets/img/about-img_11zon.webp" alt="Dr. Arun Goel at his desk in the Meerut clinic" style="border-radius:15px">
+                       
                    </div>
                </div>
 
                <div class="col-lg-6 info">
                    <h5 class="cstm-about">ABOUT</h5>
-                   <h2> <strong>Dr. Arun Goel - A Legacy of Excellence in ENT Care</strong></h2>
+                   <h1 class="h2"> <strong>About Dr. Arun Goel, ENT surgeon in Meerut</strong></h1>
                    <p style="font-size:16px; font-weight:500;">
-                   Dr. Arun Goel is not just a name but a legacy in the realm of ENT care in Meerut. With a career spanning over two decades, Dr. Goel has established himself as a leading ENT specialist and surgeon, revered for his expertise, compassion, and unwavering dedication to his patients.
+                   Dr. Arun Goel (MBBS, MS ENT) has treated ear, nose and throat problems in Meerut since 1998. The clinic is at Samrat Palace, Ramgarhi, and is open Monday to Saturday, 10 AM to 6 PM.
                 </p>
                
                    <!--<ul>-->
@@ -164,7 +152,7 @@
                    <!--        </div>-->
                    <!--    </li>-->
                    <!--</ul>-->
-                   <a class="btn btn-md btn-gradient" href="contact-us" data-abc="true"><i class="fas fa-angle-right"></i> Make Appoinment</a>
+                   <a class="btn btn-md btn-gradient" href="contact-us" data-abc="true"><i class="fas fa-angle-right"></i> Make Appointment</a>
                </div>
 
            </div>
@@ -181,10 +169,10 @@
                 <h2 class="custm-fnt">Journey and Education</h2>
                 <div class="col-lg-12 ">
 
-                    <h5 class="custm-fnt2">The Odyssey of a Visionary ENT Surgeon</h5>
+                    <h5 class="custm-fnt2">LLRM Medical College, Meerut</h5>
                 </div>
                 <ul>
-                    <li>Dr. Arun Goel embarked on his medical journey at the prestigious LLRM Medical College in Meerut, where he pursued his MBBS with a passion for making a difference in people's lives. His relentless pursuit of knowledge led him to specialize in Otorhinolaryngology (ENT), completing his MS ENT with flying colors.</li>
+                    <li>Dr. Goel joined LLRM Medical College, Meerut, in 1986. He completed his MBBS and then his MS in ENT (ear, nose and throat surgery).</li>
                    
                 </ul>
                 <div class="doctor">
@@ -196,7 +184,7 @@
                 <h2 class="custm-fnt">Commitment to the Community</h2>
                  <div class="col-lg-12 ">
               
-                    <h5 class="custm-fnt2"> Serving the Heart of Meerut with Empathy and Excellence</h5>
+                    <h5 class="custm-fnt2"> Awareness programs and free camps</h5>
                 </div>
                 <ul>
                     <li>Dr. Goel's philosophy extends beyond medical treatment. He believes in empowering his patients with knowledge, understanding, and the comfort that they are in capable hands. His clinic regularly conducts awareness programs and free camps, contributing to a healthier Meerut.</li>
@@ -210,11 +198,11 @@
             <div class="col-lg-6 info">
                 <h2 class="custm-fnt">Professional Experience</h2>
                 <div class="col-lg-12 ">
-                    <h5 class="custm-fnt2">A Trailblazer in ENT Care</h5>
+                    <h5 class="custm-fnt2">Mumbai, then Meerut since 1998</h5>
                 </div>
                 <ul>
-                    <li>After his studies, Dr. Goel honed his skills in various esteemed hospitals in Mumbai, a city known for its cutting-edge medical facilities. This experience enriched him with diverse perspectives and advanced techniques in ENT care.</li>
-                    <li>In 1998, Dr. Goel returned to his roots in Meerut and founded his own clinic, an institution that would become a beacon of hope for thousands grappling with ENT disorders. Situated opposite Chetan Medical Complex, near RG Inter College, his clinic is a testament to his commitment to serving the community.</li>
+                    <li>After his studies, Dr. Goel worked in hospitals in Mumbai for several years.</li>
+                    <li>In 1998 he returned to Meerut and started his own ENT clinic.</li>
                    
                 </ul>
                 <div class="doctor">
@@ -226,11 +214,11 @@
                 <h2 class="custm-fnt">Specializations and Achievements</h2>
                 <div class="col-lg-12 ">
 
-                    <h5 class="custm-fnt2">A Pioneer in Advanced ENT Procedures</h5>
+                    <h5 class="custm-fnt2">Cochlear implants, endoscopic surgery and rhinoplasty</h5>
                 </div>
                 <ul>
-                    <li>Dr. Goel is renowned for his expertise in a spectrum of ENT services, but his most notable contribution is pioneering cochlear implant surgery in Meerut. He is the only ENT surgeon in the region offering this life-changing procedure, bringing the joy of hearing to countless individuals.</li>
-                    <li>His clinic is not just a medical facility; it's a hub of innovation and compassion, where every patient is treated with the utmost care and respect.</li>
+                    <li>He performs <a href="cochlear-implant">cochlear implant surgery</a> and has done more than 100 cochlear implants in children. He also does endoscopic surgeries such as CSF rhinorrhea repair, optic nerve decompression, orbital decompression and endoscopic DCR. He is trained in cosmetic surgery of the nose and has done more than 100 rhinoplasties.</li>
+                    <li>The centre has an <a href="opd">ENT OPD</a>, a <a href="hearing">hearing, vertigo and speech clinic</a> and a <a href="moduler">modular operating theatre</a>.</li>
                    
                 </ul>
                 <div class="doctor">

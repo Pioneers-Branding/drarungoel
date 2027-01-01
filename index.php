@@ -65,14 +65,15 @@
             <div class="double-items">
                 <div class="row align-center">
                     <div class="col-lg-6 info">
-                        <h1 class="h2 wow fadeInDown" data-wow-duration="1s" style="color: #004264;">Dr. Arun Goel –  <strong style="color: #ff3f1e;">Premier ENT Specialist in Meerut</strong></h1>
+                        <h1 class="h2 wow fadeInDown" data-wow-duration="1s" style="color: #004264;">Dr. Arun Goel, <strong style="color: #ff3f1e;">ENT Specialist in Meerut</strong></h1>
                         <p class="wow fadeInLeft" data-wow-duration="1.5s">
-                            Welcome to the premier ENT care destination in Meerut, led by the esteemed Dr. Arun Goel. With over two decades of experience in ENT care and a pioneering role in cochlear implant surgery, Dr. Goel is your trusted partner in achieving optimal ear, nose, and throat health.
+                            Dr. Arun Goel (MBBS, MS ENT) has treated ear, nose and throat problems in Meerut since 1998. The clinic is at Samrat Palace, Ramgarhi, and is open Monday to Saturday, 10 AM to 6 PM. He sees adults and children for ear infections, hearing loss, sinus trouble, tonsils, voice problems, snoring and vertigo.
                         </p>
-                      <a class="btn btn-md btn-gradient" href="contact-us" data-abc="true"><i class="fas fa-angle-right"></i>Contact Us</a>
+                      <a class="btn btn-md btn-gradient" href="contact-us" data-abc="true"><i class="fas fa-angle-right"></i>Book a visit</a>
+                            <a class="btn btn-md btn-gradient" href="tel:+919548508510"><i class="fas fa-phone"></i>Call 95485 08510</a>
                     </div>
                     <div class="col-lg-6 thumb">
-                        <img src="assets/img/thumb/banner-goel.png" alt="Thumb">
+                        <img src="assets/img/thumb/banner-goel.webp" alt="Dr. Arun Goel, ENT specialist in Meerut">
                     </div>
                 </div>
             </div>
@@ -96,20 +97,8 @@
 
                <div class="col-lg-6 thumb">
                    <div class="thumb-box">
-                       <img src="assets/img/about-img_11zon.webp" alt="Thumb" style="border-radius:15px">
-                       <div class="intro-video">
-                           <div class="video">
-                               <a href="" class="popup-youtube relative theme video-play-button item-center" data-abc="true">
-                                   <i class="fa fa-play"></i>
-                               </a>
-                           </div>
-                           <div class="content">
-                               <h5>Let’s see our intro video</h5>
-                               <p>
-                                   If your smile is not becoming to you, then you should be coming.
-                               </p>
-                           </div>
-                       </div>
+                       <img src="assets/img/about-img_11zon.webp" alt="Dr. Arun Goel at his desk in the Meerut clinic" style="border-radius:15px">
+                       
                    </div>
                </div>
 
@@ -117,10 +106,10 @@
                    <h5 class="cstm-about">ABOUT</h5>
                    <h2> <strong>DR GOEL'S ENT SUPERSPECIALITY CENTRE</strong></h2>
                    <p style="font-size:16px; font-weight:500;">
-                    Dr. Arun Goel is a renowned ENT Specialist in Meerut, has been working In the field of ENT care since 1998. He started his journey in 1986 as a student of medical science at LLRM, Medical college, Meerut after completing his MBBS he opted MS ENT. After completing his studies he worked in various hospitals of Mumbai for several years. In 1998 he started his own clinic for ENT care opposite Chetan Medical Complex, Near RG Inter college, Meerut
+                    Dr. Arun Goel is an ENT specialist in Meerut. He joined LLRM Medical College, Meerut, in 1986 and completed his MBBS and then his MS in ENT. He worked in hospitals in Mumbai for several years and started his own ENT clinic in Meerut in 1998.
                 </p>
                 <p style="font-size:16px; font-weight:500;">
-                   He is the only cochlear implant surgeon in whole western U P . He has done more than 100 successful cochlear implants in children. He is the only ENT surgeon doing advanced endoscopic surgeries like CSF rhinorrhea, optin N decompression ,orbital decompression & endoscopic DCR. He is also trained to do cosmetic surgeries of nose & has done more than 100 rhinoplasties in different patients 
+                   He performs <a href="cochlear-implant">cochlear implant surgery</a> and has done more than 100 cochlear implants in children. He also does endoscopic surgeries such as CSF rhinorrhea repair, optic nerve decompression, orbital decompression and endoscopic DCR. He is trained in cosmetic surgery of the nose and has done more than 100 rhinoplasties. 
                 </p>
                    <!--<ul>-->
                    <!--    <li>-->
@@ -161,7 +150,7 @@
                 <div class="col-lg-8 offset-lg-2">
                     <div class="site-heading text-center">
                         <h4>Services</h4>
-                        <h2>Our Department</h2>
+                        <h2>ENT problems we treat</h2>
                         <!-- <p>
                             While mirth large of on front. Ye he greater related adapted proceed entered an. Through it examine express promise no. Past add size game cold girl off how old
                         </p> -->
@@ -181,7 +170,7 @@
                             <div class="info">
                                 <h4><a href="ear">Ear Conditions</a></h4>
                                 <p>
-                                    Sudden up my excuse to suffer ladies though or. Bachelor possible marianne one directly confined the mention process.  
+                                    Blocked ears, ear wax, infections, a hole in the eardrum and hearing loss, in adults and children.  
                                 </p>
                                 <!-- <div class="head-of">
                                     <p>
@@ -202,7 +191,7 @@
                             <div class="info">
                                 <h4><a href="ear-infections">Ear Infections in children</a></h4>
                                 <p>
-                                    We provide effective treatments for ear infections, ensuring relief and prevention of future occurrences for patients of all... 
+                                    Ear pain, discharge or trouble hearing in a child, and what to do when infections keep coming back. 
                                 </p>
                                 <!-- <div class="head-of">
                                     <p>
@@ -223,7 +212,7 @@
                             <div class="info">
                                 <h4><a href="tinnitus">Tinnitus</a></h4>
                                 <p>
-                                   Our clinic offers innovative solutions to manage tinnitus, helping patients cope with ringing and other persistent sounds in... 
+                                   Ringing or buzzing in the ears: finding the cause and ways to make the sound easier to live with. 
                                 </p>
                                <!-- <div class="head-of">
                                     <p>
@@ -244,7 +233,7 @@
                             <div class="info">
                                 <h4><a href="nose"> Nose Conditions </a></h4>
                                 <p>
-                                    We address a variety of nose conditions, utilizing the latest methods to restore nasal function and comfort.
+                                    Blocked nose, allergy, polyps and loss of smell, checked with a nasal endoscope when needed.
                                 </p>
                                 <div class="head-of">
                                     <!-- <p>
@@ -252,7 +241,7 @@
                                     </p>
                                 </div> -->
                                 <div class="bottom">
-                                    <a href="#"><i class="fas fa-arrow-right"></i></a>
+                                    <a href="nose"><i class="fas fa-arrow-right"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -268,7 +257,7 @@
                         <div class="info">
                             <h4><a href="sinusitis">Sinusitis</a></h4>
                             <p>
-                                Tailored treatments for sinusitis aim to alleviate discomfort and restore sinus health through advanced...
+                                Face pain, thick discharge and a blocked nose that does not clear: medicines first, surgery if needed.
 
                             </p>
                             <!-- <div class="head-of">
@@ -290,7 +279,7 @@
                         <div class="info">
                             <h4><a href="deviated-septum">Deviated Septum</a></h4>
                             <p>
-                                Corrective procedures for a deviated septum are performed here to improve breathing and alleviate related symptoms.
+                                A bent wall inside the nose can block one side. See when it needs septoplasty and when it does not.
                             </p>
                            <!-- <div class="head-of">
                                 <p>
@@ -312,7 +301,7 @@
                         <div class="info">
                             <h4><a href="throat">Throat Conditions </a></h4>
                             <p>
-                                Our expertise encompasses a range of throat conditions, offering relief and treatment for both acute and...
+                                Sore throat, trouble swallowing, a lump feeling in the throat and infections that return.
                             </p>
                            <!-- <div class="head-of">
                                 <p>
@@ -336,7 +325,7 @@
                         <div class="info">
                             <h4><a href="tonsillitis"> Tonsillitis </a></h4>
                             <p>
-                                We provide comprehensive care for tonsillitis, focusing on both surgical and non-surgical treatment options for...
+                                Swollen, painful tonsils: treatment with medicines, and when removing them is worth discussing.
                             </p>
                            <!-- <div class="head-of">
                                 <p>
@@ -359,7 +348,7 @@
                         <div class="info">
                             <h4><a href="voice"> Voice Disorders </a></h4>
                             <p>
-                                Specialized care for voice disorders is available to patients, with a focus on recovery and vocal health preservation. 
+                                A hoarse or weak voice that does not settle, with a look at the vocal cords to find out why. 
                             </p>
                            <!-- <div class="head-of">
                                 <p>
@@ -380,7 +369,7 @@
                         <div class="info">
                             <h4><a href="pediatric-ent"> Pediatric ENT Care  </a></h4>
                             <p>
-                                Our pediatric ENT services cater to children's unique needs, ensuring gentle and effective treatment for our...
+                                Ear infections, adenoids, tonsils, sinus trouble and hearing checks for children.
                             </p>
                            <!-- <div class="head-of">
                                 <p>
@@ -400,7 +389,7 @@
                         <div class="info">
                             <h4><a href="sleep-apnea">  Sleep Apnea and Snoring   </a></h4>
                             <p>
-                                We offer specialized care for pediatric ear infections, focusing on effective treatments that comfort and heal. 
+                                Loud snoring, pauses in breathing at night and daytime tiredness: tests and treatment choices. 
                             </p>
                            <!-- <div class="head-of">
                                 <p>
@@ -452,7 +441,7 @@
                                 <img src="./assets/img/hearing test.png" alt="" srcset="">
                             </div>
                             <p>
-                               Welcome to Dr. Goel's ENT Superspeciality Centre, Meerut's premier destination for advanced ear, nose, and throat healthcare..
+                               Consultations, hearing tests, OAE and BERA, and nasal and throat endoscopy.
                             </p>
                              <a class="btn btn-sm circle btn-theme border" href="opd" data-abc="true"><i class="fas fa-angle-right"></i> Read More</a> 
                         </div>
@@ -470,7 +459,7 @@
                                 <img src="./assets/img/audiometer.png" alt="" srcset="">
                             </div>
                             <p>
-                               Welcome to the specialised Hearing, Vertigo, and Speech Clinic at Dr. Goel's ENT Superspeciality Centre...
+                               Hearing tests, help for dizziness and balance problems, and speech therapy.
 
 
                             </p>
@@ -490,7 +479,7 @@
                                 <img src="./assets/img/impedance.png" alt="" srcset="">
                             </div>
                             <p>
-                                Welcome to the state-of-the-art Modular Operating Theatre (OT) at Dr. Goel's ENT Superspeciality Centre...
+                                The operating theatre used for ear, nose and throat surgery at the centre.
                             </p>
                              <a class="btn btn-sm circle btn-theme border" href="moduler" data-abc="true"><i class="fas fa-angle-right"></i> Read More</a> 
                         </div>
@@ -611,16 +600,16 @@
                             <li>
                                 <h5>Community Trust</h5>
                                 <p>
-                                    A legacy of trust built over years of dedicated service.
+                                    In practice in Meerut since 1998.
                                 </p>
                             </li>
                         </ul>
-                        <a class="btn btn-md btn-gradient" href="contact-us"><i class="fas fa-angle-right"></i> Make Appoinment</a>
+                        <a class="btn btn-md btn-gradient" href="contact-us"><i class="fas fa-angle-right"></i> Make Appointment</a>
                     </div>
 
                     <div class="col-lg-6">
                         <div class="thumb">
-                            <img src="assets/img/thumb/why-choose-us.png" alt="Thumb" style="border-radius:15px"> 
+                            <img src="assets/img/thumb/why-choose-us.webp" alt="Dr. Arun Goel examining a patient's ear" style="border-radius:15px"> 
                         </div>
                     </div>
 
@@ -680,7 +669,7 @@
                     <div class="single-item col-lg-6 col-md-6">
                         <div class="item">
                             <div class="thumb">
-                                <img src="assets/img/dr-akash.png" alt="Thumb" style="border-radius: 25px; box-shadow: 2px 4px #888888;">
+                                <img src="assets/img/dr-akash.png" alt="Aakash Chaudhary, audiologist" style="border-radius: 25px; box-shadow: 2px 4px #888888;">
                                 <!-- <div class="contact">
                                     <ul>
                                         <li>
@@ -836,7 +825,7 @@
                         <span class="home-faq-icon"><i class="fas fa-chevron-down"></i></span>
                     </button>
                     <div class="home-faq-answer">
-                        Yes. Dr. Arun Goel offers complete evaluation and treatment for both temporary and permanent hearing loss—ranging from earwax removal and medical/microscopic ear care to hearing aids and cochlear implant surgery in Meerut.
+                        Yes. Dr. Arun Goel offers complete evaluation and treatment for both temporary and permanent hearing loss—ranging from earwax removal and medical/microscopic ear care to hearing aids and <a href="cochlear-implant">cochlear implant surgery</a> in Meerut.
                     </div>
                 </div>
 
@@ -866,7 +855,7 @@
                         <span class="home-faq-icon"><i class="fas fa-chevron-down"></i></span>
                     </button>
                     <div class="home-faq-answer">
-                        Yes. When earwax builds up and becomes impacted against the eardrum, it can block sound waves and cause muffled hearing, ear fullness, ringing (tinnitus), or mild earache. Safe microscopic or suction removal by an ENT specialist quickly restores clarity.
+                        Yes. When earwax builds up and becomes impacted against the eardrum, it can block sound waves and cause muffled hearing, ear fullness, ringing (tinnitus), or mild earache. An ENT doctor can remove it safely under a microscope or with suction. See <a href="ear#ear-wax">ear wax: what to do and what to avoid</a>.
                     </div>
                 </div>
 

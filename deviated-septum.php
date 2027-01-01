@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-        content="Struggle with breathing due to a deviated septum? Get expert septoplasty from Dr. Arun Goel in Meerut for improved breathing and better quality of life.">
+        content="A bent nasal septum can block one side of the nose. See the signs, the checks and when septoplasty is needed, from Dr. Arun Goel's ENT clinic in Meerut.">
     <meta name="Title" content="Effective Deviated Septum Correction by Dr. Arun Goel in Meerut">
 
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/linuxguist/faqa@main/styles.css">
@@ -16,7 +16,7 @@
 
 
     <!-- ========== Page Title ========== -->
-    <title>Deviated Septum</title>
+    <title>Deviated Septum and Septoplasty in Meerut | Dr. Arun Goel</title>
 
     <?php include('header-link.php'); ?>
 
@@ -123,9 +123,7 @@
           <div class="col-lg-12 mt-5 mb-5">
             <div class="row">
               <div class="col-lg-7">
-                <h1 style="font-size: 40px;">
-                  <a href="#" style="color:#ff3f1e !important">Leading Deviated Septum Correction in Meerut by Dr. Arun Goel</a>
-                </h1>
+                <h1 style="font-size: 40px; font-weight:700; color:#ff3f1e">Deviated septum treatment in Meerut</h1>
                <p style="color:#fff; font-size:17px">A deviated septum, an often undiagnosed condition, can cause significant breathing difficulties and recurrent sinus issues. In Meerut, Dr. Arun Goel's ENT Clinic is at the forefront of diagnosing and surgically correcting deviated septa, restoring clear breathing and improving quality of life.</p>
                 <!--<div class="ivf_sec taining-list-block">-->
                 <!--  <ul>-->
@@ -140,7 +138,7 @@
                 <br> 
                 <div style=" background:#fff; padding:18px; padding-left:55px; border-radius:20px ; box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;">
                 <h2 style="font-size: 40px; color: #fff">
-                  <a href="#">Book an Appointment </a>
+                  <span style="color:#232f3f; font-weight:700">Book an Appointment</span>
                 </h2>
 
                 <!--<div class="form col-md-12 align-self-end ">-->
@@ -173,7 +171,7 @@
                   <div style="display: flex; align-items: flex-start; gap: 8px; margin-top: 10px; margin-bottom: 12px;">
                     <input type="checkbox" id="dpdp-consent" name="dpdp_consent" required style="width: auto; height: auto; margin-top: 4px; flex-shrink: 0;" />
                     <label for="dpdp-consent" style="font-size: 12px; line-height: 1.4; color: #333; font-weight: 400; margin: 0;">
-                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy.php" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
+                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
                     </label>
                   </div>                  <button
                     class="btn text-light formBtn1"
@@ -190,7 +188,7 @@
               <div class="col-lg-5">
                 <div class="info">
                   <div class="thumb pt-5">
-                   <img src="assets/img/deviated septum.png" class="" alt="Thumb">
+                   <img src="assets/img/deviated septum.png" class="" alt="">
                   </div>
                 </div>
               </div>
@@ -209,7 +207,7 @@
             <div class="row">
                 <div class="col-lg-12 info">
                     <!--<div class="thumb">-->
-                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="Thumb">-->
+                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="">-->
 
                     <!--    <div class="title">-->
                     <!--        <h3>Dr. Arun Goel Conducting Ear Examination in Meeruty</h3>-->
@@ -240,7 +238,7 @@
                       </div>
                        <div class="col-lg-4">
                            <div class="pt-5 mt-5">
-                         <img src="assets/img/deviated septum (1)_11zon.webp"  class="image-container" alt="Thumb" style="border-radius: 16px;  ">
+                         <img src="assets/img/deviated septum (1)_11zon.webp"  class="image-container" alt="" style="border-radius: 16px;  ">
                        </div>
                        </div>
                       </div>
@@ -268,11 +266,11 @@
                             <div class="col-lg-8">
                             <div class="info-box">
                                 <h3 style="font-weight:600">Why Choose Dr. Goel</h3>
-                                <h4>Opt for Dr. Arun Goel’s Expertise in Deviated Septum Correction in Meerut</h4>
+                                <h4>How Dr. Arun Goel works</h4>
                                 <ul>
                                     
                                       <li>
-                                        <h5>Renowned Expertise</h5>
+                                        <h5>Experience</h5>
                                         <p>
                                             Dr. Goel's extensive experience with septoplasty ensures high success rates.
                                         </p>
@@ -286,7 +284,7 @@
                                         </p>
                                     </li>
                                     <li>
-                                        <h5>State-of-the-Art Facility</h5>
+                                        <h5>Modern Facility</h5>
                                         <p>
                                            The clinic in Meerut is equipped with advanced technology for precise diagnosis and surgery.
                                         </p>
@@ -304,7 +302,7 @@
                         </div>
                          <div class="col-lg-4">
                               <div class="pt-5">
-                         <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="Thumb" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">
+                         <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">
                        </div>
                              </div>
              </div>

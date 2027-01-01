@@ -123,10 +123,8 @@
           <div class="col-lg-12 mt-5 mb-5">
             <div class="row">
               <div class="col-lg-7">
-                <h1 style="font-size: 40px;">
-                  <a href="#" style="color:#ff3f1e !important">Premier Tonsillitis Treatment and Care in Meerut by Dr. Arun Goel</a>
-                </h1>
-               <p style="color:#fff; font-size:17px">Tonsillitis is a common yet discomforting condition, especially prevalent in Meerut's fluctuating weather conditions. Dr. Arun Goel's ENT Clinic offers comprehensive treatment plans tailored to each patient's needs, ensuring a swift and comfortable recovery.</p>
+                <h1 style="font-size: 40px; font-weight:700; color:#ff3f1e">Tonsillitis treatment in Meerut</h1>
+               <p style="color:#fff; font-size:17px">Tonsillitis is a common yet discomforting condition. Dr. Arun Goel's ENT Clinic offers comprehensive treatment plans tailored to each patient's needs, with medicines first and surgery only when it is needed.</p>
                 <!--<div class="ivf_sec taining-list-block">-->
                 <!--  <ul>-->
                 <!--    <li>Stimulation protocol</li>-->
@@ -140,7 +138,7 @@
                 <br> 
                 <div style=" background:#fff; padding:18px; padding-left:55px; border-radius:20px ; box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;">
                 <h2 style="font-size: 40px; color: #fff">
-                  <a href="#">Book an Appointment </a>
+                  <span style="color:#232f3f; font-weight:700">Book an Appointment</span>
                 </h2>
 
                 <!--<div class="form col-md-12 align-self-end ">-->
@@ -173,7 +171,7 @@
                   <div style="display: flex; align-items: flex-start; gap: 8px; margin-top: 10px; margin-bottom: 12px;">
                     <input type="checkbox" id="dpdp-consent" name="dpdp_consent" required style="width: auto; height: auto; margin-top: 4px; flex-shrink: 0;" />
                     <label for="dpdp-consent" style="font-size: 12px; line-height: 1.4; color: #333; font-weight: 400; margin: 0;">
-                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy.php" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
+                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
                     </label>
                   </div>                  <button
                     class="btn text-light formBtn1"
@@ -190,7 +188,7 @@
               <div class="col-lg-5">
                 <div class="info">
                   <div class="thumb pt-5">
-                   <img src="assets/img/Tonsillitis.png" class="" alt="Thumb">
+                   <img src="assets/img/Tonsillitis.png" class="" alt="">
                   </div>
                 </div>
               </div>
@@ -209,7 +207,7 @@
             <div class="row">
                 <div class="col-lg-12 info">
                     <!--<div class="thumb">-->
-                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="Thumb">-->
+                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="">-->
 
                     <!--    <div class="title">-->
                     <!--        <h3>Dr. Arun Goel Conducting Ear Examination in Meeruty</h3>-->
@@ -239,7 +237,7 @@
                       </div>
                        <div class="col-lg-4">
                            <div class="pt-5 mt-5">
-                         <img src="assets/img/Tonsillitis (1)_11zon.webp"  class="image-container" alt="Thumb" style="border-radius: 16px;  ">
+                         <img src="assets/img/Tonsillitis (1)_11zon.webp"  class="image-container" alt="" style="border-radius: 16px;  ">
                        </div>
                        </div>
                       </div>
@@ -266,7 +264,7 @@
                             <div class="col-lg-8">
                             <div class="info-box">
                                 <h3 style="font-weight:600">Why Choose Dr. Goel</h3>
-                                <h4>Dr. Arun Goel: Your Trusted Tonsillitis Specialist in Meerut</h4>
+                                <h4>How Dr. Arun Goel works</h4>
                                 <ul>
                                     
                                       <li>
@@ -302,7 +300,7 @@
                         </div>
                          <div class="col-lg-4">
                               <div class="pt-5">
-                         <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="Thumb" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">
+                         <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">
                        </div>
                              </div>
              </div>

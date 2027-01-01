@@ -272,7 +272,7 @@ $page_title = isset($current_post['meta_title']) ? $current_post['meta_title'] :
     <section class="post-hero">
         <div class="container">
             <div class="post-breadcrumb">
-                <a href="index.php">Home</a> &rsaquo; <a href="blog.php">Health Blog</a> &rsaquo; <span><?php echo htmlspecialchars($current_post['category']); ?></span>
+                <a href="/">Home</a> &rsaquo; <a href="blog">Health Blog</a> &rsaquo; <span><?php echo htmlspecialchars($current_post['category']); ?></span>
             </div>
             <h1><?php echo htmlspecialchars($current_post['title']); ?></h1>
             <div class="post-meta">
@@ -313,8 +313,8 @@ $page_title = isset($current_post['meta_title']) ? $current_post['meta_title'] :
                         <div class="post-cta-box">
                             <h4 style="color: #004264; font-weight: 700; margin-bottom: 8px;">Need ENT Consultation in Meerut?</h4>
                             <p style="margin-bottom: 14px;">Book an appointment with Dr. Arun Goel at Dr. Goel's ENT Clinic for personalized evaluation and treatment.</p>
-                            <a href="contact-us.php" class="btn text-light" style="background: #ea661c; padding: 10px 22px; font-weight: 600; border-radius: 6px;">Book Appointment</a>
-                            <a href="blog.php" class="btn btn-outline-secondary ml-2" style="padding: 10px 20px; border-radius: 6px;">&larr; Back to Blog</a>
+                            <a href="contact-us" class="btn text-light" style="background: #ea661c; padding: 10px 22px; font-weight: 600; border-radius: 6px;">Book Appointment</a>
+                            <a href="blog" class="btn btn-outline-secondary ml-2" style="padding: 10px 20px; border-radius: 6px;">&larr; Back to Blog</a>
                         </div>
                     </article>
                 </div>
@@ -322,12 +322,12 @@ $page_title = isset($current_post['meta_title']) ? $current_post['meta_title'] :
                 <div class="col-lg-4">
                     <div class="post-article-card" style="padding: 24px;">
                         <h4 style="color: #004264; font-weight: 700; margin-bottom: 16px; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px;">ENT Care Services</h4>
-                        <a href="ear-infections.php" class="sidebar-service-link">Child Ear Infections Treatment</a>
-                        <a href="pediatric-ent.php" class="sidebar-service-link">Pediatric ENT Care</a>
-                        <a href="pediatric-sinusitis.php" class="sidebar-service-link">Pediatric Sinusitis</a>
-                        <a href="hearing.php" class="sidebar-service-link">Hearing &amp; Audiometry Clinic</a>
-                        <a href="tonsillitis.php" class="sidebar-service-link">Tonsillitis Treatment</a>
-                        <a href="contact-us.php" class="sidebar-service-link" style="background: #ea661c; color: #ffffff; border-color: #ea661c; text-align: center; margin-top: 14px;">Book an Appointment</a>
+                        <a href="ear-infections" class="sidebar-service-link">Child Ear Infections Treatment</a>
+                        <a href="pediatric-ent" class="sidebar-service-link">Pediatric ENT Care</a>
+                        <a href="pediatric-sinusitis" class="sidebar-service-link">Pediatric Sinusitis</a>
+                        <a href="hearing" class="sidebar-service-link">Hearing &amp; Audiometry Clinic</a>
+                        <a href="tonsillitis" class="sidebar-service-link">Tonsillitis Treatment</a>
+                        <a href="contact-us" class="sidebar-service-link" style="background: #ea661c; color: #ffffff; border-color: #ea661c; text-align: center; margin-top: 14px;">Book an Appointment</a>
                     </div>
                 </div>
             </div>

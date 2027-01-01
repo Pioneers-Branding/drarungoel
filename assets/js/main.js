@@ -280,9 +280,9 @@
         /* ==================================================
             Preloader Init
          ===============================================*/
-        $(window).on('load', function() {
+        $(function() {
             // Animate loader off screen
-            $(".se-pre-con").fadeOut("slow");;
+            $(".se-pre-con").fadeOut("fast");
         });
 
 

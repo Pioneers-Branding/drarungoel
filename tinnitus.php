@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-        content="End the constant ringing with expert tinnitus treatment by Dr. Arun Goel in Meerut. Embrace silence again with personalized care and advanced treatment options.">
+        content="Ringing or buzzing in your ears? See the common causes, the hearing tests and the ways to manage tinnitus at Dr. Arun Goel's ENT clinic in Meerut.">
     <meta name="Title" content="Comprehensive Tinnitus Treatment by Dr. Arun Goel in Meerut">
 
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/linuxguist/faqa@main/styles.css">
@@ -16,7 +16,7 @@
 
 
     <!-- ========== Page Title ========== -->
-    <title>Tinnitus</title>
+    <title>Tinnitus (Ringing in Ears) Treatment in Meerut | Dr. Goel</title>
 
     <?php include('header-link.php'); ?>
 
@@ -120,9 +120,7 @@
           <div class="col-lg-12 mt-5 mb-5">
             <div class="row">
               <div class="col-lg-7">
-                <h1 style="font-size: 40px;">
-                  <a href="#" style="color:#ff3f1e !important">Expert Tinnitus Relief in Meerut at Dr. Arun Goel's ENT Clinic</a>
-                </h1>
+                <h1 style="font-size: 40px; font-weight:700; color:#ff3f1e">Tinnitus (ringing in the ears): help in Meerut</h1>
                <p style="color:#fff; font-size:17px">Tinnitus, the perception of noise or ringing in the ears, is a common condition that can significantly impact one's quality of life. At Dr. Arun Goel's ENT Clinic in Meerut, we offer advanced and personalized treatments for tinnitus, aiming to provide relief and improve life quality.</p>
                 <!--<div class="ivf_sec taining-list-block">-->
                 <!--  <ul>-->
@@ -137,7 +135,7 @@
                 <br> 
                 <div style=" background:#fff; padding:18px; padding-left:55px; border-radius:20px ; box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;">
                 <h2 style="font-size: 40px; color: #fff">
-                  <a href="#">Book an Appointment </a>
+                  <span style="color:#232f3f; font-weight:700">Book an Appointment</span>
                 </h2>
 
                 <!--<div class="form col-md-12 align-self-end ">-->
@@ -171,7 +169,7 @@ oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..?)\../g, '
                   <div style="display: flex; align-items: flex-start; gap: 8px; margin-top: 10px; margin-bottom: 12px;">
                     <input type="checkbox" id="dpdp-consent" name="dpdp_consent" required style="width: auto; height: auto; margin-top: 4px; flex-shrink: 0;" />
                     <label for="dpdp-consent" style="font-size: 12px; line-height: 1.4; color: #333; font-weight: 400; margin: 0;">
-                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy.php" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
+                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
                     </label>
                   </div>                  <button
                     class="btn text-light formBtn1"
@@ -188,7 +186,7 @@ oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..?)\../g, '
               <div class="col-lg-5">
                 <div class="info">
                   <div class="thumb pt-5">
-                   <img src="assets/img/Tinnitus.png" class="" alt="Thumb">
+                   <img src="assets/img/Tinnitus.png" class="" alt="">
                   </div>
                 </div>
               </div>
@@ -207,7 +205,7 @@ oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..?)\../g, '
             <div class="row">
                 <div class="col-lg-12 info">
                     <!--<div class="thumb">-->
-                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="Thumb">-->
+                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="">-->
 
                     <!--    <div class="title">-->
                     <!--        <h3>Dr. Arun Goel Conducting Ear Examination in Meeruty</h3>-->
@@ -227,18 +225,18 @@ oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..?)\../g, '
                          <div class="row">
                         <div class="col-lg-8">
                         <h3>Conditions and Details</h3>
-                        <h4>Understanding Tinnitus and Its Prevalence in Meerut</h4>
+                        <h4>What tinnitus is</h4>
                         <ul>
-                            <li>Tinnitus affects a significant portion of Meerut's population, with varying degrees of severity.</li>
+                            <li>Tinnitus is a sound you hear in your ears or head that does not come from outside.</li>
                             <li>Common causes include prolonged exposure to loud noise, age-related hearing loss, and certain health conditions.</li>
                             <li>Symptoms manifest as a persistent ringing, buzzing, or hissing sound in the ears, which can be continuous or intermittent.</li>
-                            <li>While tinnitus is often associated with underlying auditory problems, it can also be exacerbated by stress and anxiety, prevalent in urban environments like Meerut.</li>
+                            <li>While tinnitus is often associated with underlying auditory problems, it can also be exacerbated by stress and anxiety.</li>
                             
                         </ul>
                       </div>
                        <div class="col-lg-4">
                            <div class="pt-5 mt-5">
-                         <img src="assets/img/Tinnitus Conditions and Details_11zon.webp"  class="image-container" alt="Thumb" style="border-radius: 16px;  ">
+                         <img src="assets/img/Tinnitus Conditions and Details_11zon.webp"  class="image-container" alt="" style="border-radius: 16px;  ">
                        </div>
                        </div>
                       </div>
@@ -266,7 +264,7 @@ oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..?)\../g, '
                             <div class="col-lg-8">
                             <div class="info-box">
                                 <h3 style="font-weight:600">Why Choose Dr. Goel</h3>
-                                <h4>Why Dr. Arun Goel is the Preferred Tinnitus Specialist in Meerut</h4>
+                                <h4>How Dr. Arun Goel works</h4>
                                 <ul>
                                     <li>
                                         <h5>Dedicated Expertise</h5>
@@ -287,7 +285,7 @@ oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..?)\../g, '
                                         </p>
                                     </li>
                                     <li>
-                                        <h5>State-of-the-Art Technology</h5>
+                                        <h5>Modern Technology</h5>
                                         <p>
                                             The clinic is equipped with advanced diagnostic tools to accurately assess tinnitus and monitor treatment progress.
                                         </p>
@@ -298,7 +296,7 @@ oninput="this.value = this.value.replace(/[^0-9.]/g, '').replace(/(\..?)\../g, '
                         </div>
                          <div class="col-lg-4">
                               <div class="pt-5">
-                         <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="Thumb" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">
+                         <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">
                        </div>
                              </div>
              </div>

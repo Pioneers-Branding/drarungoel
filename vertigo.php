@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-        content="Dr. Arun Goel provides comprehensive vertigo diagnosis and treatment in Meerut. Get personalized care and effective solutions for vertigo-related issues.">
+        content="Room spinning when you turn your head? See the causes of vertigo, the balance tests and how BPPV is treated at Dr. Arun Goel's ENT clinic in Meerut.">
     <meta name="Title" content="Expert Vertigo Treatment in Meerut by Dr. Arun Goel">
 
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/linuxguist/faqa@main/styles.css">
@@ -16,7 +16,7 @@
 
 
     <!-- ========== Page Title ========== -->
-    <title>Vertigo </title>
+    <title>Vertigo Treatment in Meerut | Dr. Arun Goel, ENT</title>
 
     <?php include('header-link.php'); ?>
 
@@ -123,9 +123,7 @@
           <div class="col-lg-12 mt-5 mb-5">
             <div class="row">
               <div class="col-lg-7">
-                <h1 style="font-size: 40px;">
-                  <a href="#" style="color:#ff3f1e !important">Expert Vertigo Diagnosis and Treatment in Meerut by Dr. Arun Goel</a>
-                </h1>
+                <h1 style="font-size: 40px; font-weight:700; color:#ff3f1e">Vertigo diagnosis and treatment in Meerut</h1>
                <p style="color:#fff; font-size:17px">Vertigo can be a disorienting and distressing experience, often stemming from inner ear issues. At Dr. Arun Goel's ENT Clinic in Meerut, we specialize in diagnosing and treating vertigo, providing effective solutions to regain balance and stability.</p>
                 <!--<div class="ivf_sec taining-list-block">-->
                 <!--  <ul>-->
@@ -140,7 +138,7 @@
                 <br> 
                 <div style=" background:#fff; padding:18px; padding-left:55px; border-radius:20px ; box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;">
                 <h2 style="font-size: 40px; color: #fff">
-                  <a href="#">Book an Appointment </a>
+                  <span style="color:#232f3f; font-weight:700">Book an Appointment</span>
                 </h2>
 
                 <!--<div class="form col-md-12 align-self-end ">-->
@@ -173,7 +171,7 @@
                   <div style="display: flex; align-items: flex-start; gap: 8px; margin-top: 10px; margin-bottom: 12px;">
                     <input type="checkbox" id="dpdp-consent" name="dpdp_consent" required style="width: auto; height: auto; margin-top: 4px; flex-shrink: 0;" />
                     <label for="dpdp-consent" style="font-size: 12px; line-height: 1.4; color: #333; font-weight: 400; margin: 0;">
-                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy.php" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
+                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
                     </label>
                   </div>                  <button
                     class="btn text-light formBtn1"
@@ -190,7 +188,7 @@
               <div class="col-lg-5">
                 <div class="info">
                   <div class="thumb pt-5">
-                   <img src="assets/img/Vertigo.png" class="" alt="Thumb">
+                   <img src="assets/img/Vertigo.png" class="" alt="">
                   </div>
                 </div>
               </div>
@@ -209,7 +207,7 @@
             <div class="row">
                 <div class="col-lg-12 info">
                     <!--<div class="thumb">-->
-                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="Thumb">-->
+                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="">-->
 
                     <!--    <div class="title">-->
                     <!--        <h3>Dr. Arun Goel Conducting Ear Examination in Meeruty</h3>-->
@@ -234,13 +232,13 @@
                             <li>Vertigo is a spinning sensation or dizziness, often related to inner ear or brain issues.</li>
                             <li>Common causes include benign paroxysmal positional vertigo (BPPV), Meniere’s disease, and vestibular neuritis.</li>
                             <li>Symptoms may include spinning sensation, balance problems, nausea, and hearing loss.</li>
-                            <li>Environmental factors and lifestyle habits in Meerut can influence the incidence and severity of vertigo.</li>
+                            <li>Go to a hospital straight away if vertigo comes with double vision, loss of vision, or weakness, numbness or tingling in an arm or leg.</li>
                             <li>Accurate diagnosis is crucial and may involve hearing tests, balance assessments, and imaging studies.</li>
                         </ul>
                       </div>
                        <div class="col-lg-4">
                            <div class="pt-5 mt-5">
-                         <img src="assets/img/Vertigo_11zon.webp"  class="image-container" alt="Thumb" style="border-radius: 16px;  ">
+                         <img src="assets/img/Vertigo_11zon.webp"  class="image-container" alt="" style="border-radius: 16px;  ">
                        </div>
                        </div>
                       </div>
@@ -269,7 +267,7 @@
                             <div class="col-lg-8">
                             <div class="info-box">
                                 <h3 style="font-weight:600">Why Choose Dr. Goel</h3>
-                                <h4>Why Dr. Arun Goel is Meerut's Choice for Vertigo Treatment</h4>
+                                <h4>How Dr. Arun Goel works</h4>
                                 <ul>
                                     <li>
                                         <h5>Expertise in ENT and Vertigo</h5>
@@ -287,7 +285,7 @@
                                         </p>
                                     </li>
                                     <li>
-                                        <h5>State-of-the-Art Equipment</h5>
+                                        <h5>Modern Equipment</h5>
                                         <p>
                                            The clinic is equipped with advanced diagnostic tools for precise assessment of vertigo.
 
@@ -306,7 +304,7 @@
                         </div>
                          <div class="col-lg-4">
                               <div class="pt-5">
-                         <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="Thumb" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">
+                         <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">
                        </div>
                              </div>
              </div>
@@ -342,7 +340,7 @@
                                             &nbsp; <b> Is vertigo a permanent condition?</b></button>
                                         <div class="panel" style="display: none;">
                                             <div class="paragraphs" id="myDiv_id2"></div>
-                                            <p id="paragraph_id2" style="display: none;">Most cases of vertigo can be effectively managed or cured with the right treatment.
+                                            <p id="paragraph_id2" style="display: none;">Usually not. Vertigo often gets better, and treatment depends on the cause. See a doctor if it does not go away or keeps coming back. (<a href="https://www.nhs.uk/conditions/vertigo/" target="_blank" rel="noopener">NHS: vertigo</a>)
                                             </p>
                                         </div>
 

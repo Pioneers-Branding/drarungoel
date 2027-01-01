@@ -7,7 +7,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-        content="Expert Pediatric ENT services by Dr. Arun Goel in Meerut. Specializing in treating common and complex ear, nose, and throat issues in children. Compassionate, comprehensive care for your little ones.">
+        content="Ear infections, adenoids, tonsils, sinus trouble or hearing worries in a child? See the children's ENT care at Dr. Arun Goel's clinic in Meerut.">
     <meta name="Title" content="Pediatric ENT Care | Dr. Arun Goel">
 
     <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/linuxguist/faqa@main/styles.css">
@@ -123,9 +123,7 @@
           <div class="col-lg-12 mt-5 mb-5">
             <div class="row">
               <div class="col-lg-7">
-                <h1 style="font-size: 40px;">
-                  <a href="#" style="color:#ff3f1e !important">Pediatric ENT Care: Dr. Arun Goel</a>
-                </h1>
+                <h1 style="font-size: 40px; font-weight:700; color:#ff3f1e">Children's ENT care in Meerut</h1>
                <p style="color:#fff; font-size:17px">At Dr. Arun Goel's ENT Clinic in Meerut, we understand the unique challenges of pediatric ENT conditions. Our clinic specialises in treating a wide range of children's ear, nose, and throat disorders, offering compassionate, child-friendly care. With his extensive experience and gentle approach, Dr. Goel ensures the best possible outcomes for our young patients.</p>
                 <!--<div class="ivf_sec taining-list-block">-->
                 <!--  <ul>-->
@@ -140,7 +138,7 @@
                 <br> 
                 <div style=" background:#fff; padding:18px; padding-left:55px; border-radius:20px ; box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;">
                 <h2 style="font-size: 40px; color: #fff">
-                  <a href="#">Book an Appointment </a>
+                  <span style="color:#232f3f; font-weight:700">Book an Appointment</span>
                 </h2>
 
                 <!--<div class="form col-md-12 align-self-end ">-->
@@ -173,7 +171,7 @@
                   <div style="display: flex; align-items: flex-start; gap: 8px; margin-top: 10px; margin-bottom: 12px;">
                     <input type="checkbox" id="dpdp-consent" name="dpdp_consent" required style="width: auto; height: auto; margin-top: 4px; flex-shrink: 0;" />
                     <label for="dpdp-consent" style="font-size: 12px; line-height: 1.4; color: #333; font-weight: 400; margin: 0;">
-                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy.php" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
+                      I consent to the processing of my personal data for booking a callback in accordance with the <a href="privacy-policy" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
                     </label>
                   </div>                  <button
                     class="btn text-light formBtn1"
@@ -190,7 +188,7 @@
               <div class="col-lg-5">
                 <div class="info">
                   <div class="thumb pt-5">
-                   <img src="assets/img/pediatric ENT.png" class="" alt="Thumb">
+                   <img src="assets/img/pediatric ENT.png" class="" alt="">
                   </div>
                 </div>
               </div>
@@ -209,7 +207,7 @@
             <div class="row">
                 <div class="col-lg-12 info">
                     <!--<div class="thumb">-->
-                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="Thumb">-->
+                    <!--    <img src="assets/img/ear-img9_11zon.webp" class="image-container" alt="">-->
 
                     <!--    <div class="title">-->
                     <!--        <h3>Dr. Arun Goel Conducting Ear Examination in Meeruty</h3>-->
@@ -240,7 +238,7 @@
                       </div>
                        <div class="col-lg-4">
                            <div class="pt-5 mt-5">
-                         <img src="assets/img/pediatric ENT_11zon.webp"  class="image-container" alt="Thumb" style="border-radius: 16px;  ">
+                         <img src="assets/img/pediatric ENT_11zon.webp"  class="image-container" alt="" style="border-radius: 16px;  ">
                        </div>
                        </div>
                       </div>
@@ -268,7 +266,7 @@
                             <div class="col-lg-8">
                             <div class="info-box">
                                 <h3 style="font-weight:600">Why Choose Dr. Goel</h3>
-                                <h4>Trusting Dr. Goel for Your Child's ENT Care in Meerut</h4>
+                                <h4>How Dr. Arun Goel works</h4>
                                 <ul>
                                     <li>
                                         <h5>Experience</h5>
@@ -285,7 +283,7 @@
                                         </p>
                                     </li>
                                     <li>
-                                        <h5>Cutting-Edge Techniques</h5>
+                                        <h5>Modern Techniques</h5>
                                         <p>
                                            Utilizing the latest medical advancements for accurate diagnosis and effective treatment.
 
@@ -304,7 +302,7 @@
                         </div>
                          <div class="col-lg-4">
                               <div class="pt-5">
-                         <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="Thumb" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">
+                         <img src="assets/img/why choose us_11zon.jpeg" class="image-container" alt="" style="border-radius: 16px;  box-shadow: 1px 1px #888888; ">
                        </div>
                              </div>
              </div>

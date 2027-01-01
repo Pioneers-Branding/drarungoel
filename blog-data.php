@@ -64,7 +64,7 @@ $blog_posts = [
     <li><strong>Clumsiness or mild balance issues:</strong> Since the inner ear controls balance, some children appear slightly unsteady while walking or running.</li>
 </ul>
 <p>
-    For a deeper look at how our clinic evaluates these symptoms, visit our dedicated <a href="ear-infections.php" style="color:#ea661c; text-decoration:underline;">child ear infections treatment</a> page.
+    For a deeper look at how our clinic evaluates these symptoms, visit our dedicated <a href="ear-infections" style="color:#ea661c; text-decoration:underline;">child ear infections treatment</a> page.
 </p>
 
 <h2 id="different-types-of-ear-infections" style="color:#004264; font-weight:700; margin-top:32px; margin-bottom:14px;">What Are the Common Types of Childhood Ear Infections?</h2>

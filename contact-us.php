@@ -6,13 +6,13 @@
     <meta charset="utf-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Learn about Dr. Arun Goel, Meerut's distinguished ENT surgeon with a legacy of excellence in ear, nose, and throat care. Discover his journey, expertise, and commitment to patient well-being.">
-    <meta name="Title" content=" Dr. Arun Goel - Esteemed ENT Surgeon in Meerut">
+    <meta name="description" content="Dr. Goel's ENT clinic: B7, opposite Tulsi Nursing Home, Samrat Palace, Ramgarhi, Meerut. Mon to Sat, 10 AM to 6 PM. Call 95485 08510.">
+    <meta name="Title" content=" Contact Dr. Goel's ENT Clinic, Meerut">
 
 
 
     <!-- ========== Page Title ========== -->
-    <title>Contact-Us</title>
+    <title>Contact Dr. Goel's ENT Clinic, Meerut | Address, Timings</title>
 
      <?php include('header-link.php'); ?>
  
@@ -90,13 +90,14 @@
    
    <div class="top-entry-area relative default-padding text-center">
         <div class="container pb-5">
+            <h1 class="h2 mb-5">Contact Dr. Goel's ENT Clinic, Meerut</h1>
             <div class="item-box">
                 <div class="row align-center">
                     <!-- Single Item -->
                     <div class="col-lg-6 single-item">
                         <div class="item">
                             <i class="fas fa-ambulance"></i>
-                            <h4>Hostpital Address</h4>
+                            <h2 class="h4">Clinic address</h2>
                             <p>
                                B7, opposite Tulsi Nursing Home, Samrat Palace, Ramgarhi, Meerut, Uttar Pradesh 250003, India
                             </p>
@@ -119,7 +120,7 @@
                             <img src="assets/img/opening hours.png">
 
                             </i>
-                            <h4>Opening Hours</h4>
+                            <h2 class="h4">Opening hours</h2>
                             <p>
                                Monday to Saturday 
                             </p>
@@ -230,7 +231,7 @@
                     </div>
 
                     <div class="col-lg-5 wow fadeInLeft contact-form-box" style="visibility: visible; animation-name: fadeInLeft;">
-                        <h2><strong> Book Appoinment </strong></h2>
+                        <h2><strong> Book an appointment </strong></h2>
                         <form accept-charset='UTF-8' action='https://app.formester.com/forms/930a6fb1-5552-4bc5-96f3-cbd3702df31a/submissions' method='POST'>
                             <div class="row">
                                 <div class="col-lg-12">
@@ -260,7 +261,7 @@
                                     <div class="form-group" style="display: flex; align-items: flex-start; gap: 8px; margin-bottom: 15px;">
                                         <input type="checkbox" id="dpdp-consent-contact" name="dpdp_consent" required style="width: auto; height: auto; margin-top: 4px; flex-shrink: 0;">
                                         <label for="dpdp-consent-contact" style="font-size: 13px; line-height: 1.4; color: #333; font-weight: 400; margin: 0; text-align: left;">
-                                            I consent to the collection and processing of my personal data for appointment &amp; enquiry purposes in accordance with the <a href="privacy-policy.php" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
+                                            I consent to the collection and processing of my personal data for appointment &amp; enquiry purposes in accordance with the <a href="privacy-policy" target="_blank" style="color: #ea661c; text-decoration: underline;">Privacy Policy</a> (DPDP Act, 2023).
                                         </label>
                                     </div>
                                 </div>
